@@ -19,6 +19,7 @@ The markup is the one the `icon` component of mypgs defines: the token says "thi
 - With mypgs loaded, load myIcons after it. The glyphs that are in both draw identically, so the order between them never matters for the drawing.
 - `iconBoxed`, `iconMedium` and `iconLarge` belong to mypgs. On its own, myIcons draws the glyph at the font size, in the text color, and honors `--icon-size` and `--icon-color`.
 - Written in a project's SCSS, a glyph is read as a custom property: `--icon: var(--icon-glyph-star)`.
+- In forced colors (Windows high contrast) a glyph takes the text color the browser forces, instead of vanishing into the background like any other mask.
 
 ## SCSS
 
@@ -26,8 +27,8 @@ The pack is a source you can edit and compile, laid out like the icon component 
 
 - `svg/`: the original `.svg` files, the only thing edited to change a drawing.
 - `scss/_glyphs.scss`: generated from `svg/` by `npm run sync`. The drawings as `$icon-name` data URIs, `$icons-builtin` (the set). Do not edit it by hand.
-- `scss/_icons.scss`: written by hand. The `icons($set, $duo)` mixin turns the maps into the `--icon-glyph-*` custom properties and the `icon['icon-name']` option rules. Change the rules here.
-- `scss/index.scss`: includes that mixin with the whole pack.
+- `scss/_icons.scss`: written by hand. `glyphs($set, $duo)` turns the maps into the `--icon-glyph-*` custom properties, `rules($set, $duo)` writes the box and the `icon['icon-name']` option rules, which read those properties, and `icons($set, $duo)` is both. Change the rules here.
+- `scss/index.scss`: includes `icons()` with the whole pack.
 - `dist/icons.css` and `dist/icons.min.css`: compiled from `scss/index.scss`, committed.
 
 To use the pack from your own SCSS instead of loading its stylesheet, `@use "@marcix/myicons/scss"` emits the same CSS. A project that needs only a few glyphs builds a stylesheet of its own from the mixin, with a map of just those:
