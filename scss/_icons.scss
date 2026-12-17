@@ -71,9 +71,15 @@
         display: inline-block;
         width: 1em;
         height: 1em;
-        background-color: var(--icon-color, currentColor);
         vertical-align: -0.125em;
         content: "";
+    }
+
+    // the paint of the box, as in mypgs only where a mask cuts a glyph out of it: an icon-* option, or a
+    // glyph of your own on a class that starts with icon-. An icon font draws its glyph as a character on
+    // the same ::before, and a painted box would be a filled square under it
+    :where(:is([pgs~="icon"], [pgs*="icon\5B"]):is([pgs*="'icon-"], [class^="icon-"], [class*=" icon-"]))::before {
+        background-color: var(--icon-color, currentColor);
     }
 
     :is([pgs~="icon"], [pgs*="icon\5B"]) {
@@ -132,20 +138,23 @@
     // background, so a glyph painted through a mask would vanish into it, currentColor included. A
     // system color is the one value it keeps: the glyph takes the one the browser gives the text around
     // it, the text color, the link color inside a link, the button text color inside a button. Last, and
-    // as specific as the duo layers, so it replaces their colors too
+    // more specific than the duo layers, so it replaces their colors too. Only on the icons drawn through
+    // a mask, as the paint above: a font glyph keeps its own forced color
+    $_masked: ':is([pgs~="icon"], [pgs*="icon\5B"]):is([pgs*="\'icon-"], [class^="icon-"], [class*=" icon-"])';
+
     @media (forced-colors: active) {
-        :is([pgs~="icon"], [pgs*="icon\5B"])::before,
-        :is([pgs~="icon"], [pgs*="icon\5B"])::after {
+        #{$_masked}::before,
+        #{$_masked}::after {
             background-color: CanvasText;
         }
 
-        :where(a) :is([pgs~="icon"], [pgs*="icon\5B"])::before,
-        :where(a) :is([pgs~="icon"], [pgs*="icon\5B"])::after {
+        :where(a) #{$_masked}::before,
+        :where(a) #{$_masked}::after {
             background-color: LinkText;
         }
 
-        :where(button) :is([pgs~="icon"], [pgs*="icon\5B"])::before,
-        :where(button) :is([pgs~="icon"], [pgs*="icon\5B"])::after {
+        :where(button) #{$_masked}::before,
+        :where(button) #{$_masked}::after {
             background-color: ButtonText;
         }
     }

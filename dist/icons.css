@@ -295,9 +295,12 @@
   display: inline-block;
   width: 1em;
   height: 1em;
-  background-color: var(--icon-color, currentColor);
   vertical-align: -0.125em;
   content: "";
+}
+
+:where(:is([pgs~=icon], [pgs*="icon["]):is([pgs*="'icon-"], [class^=icon-], [class*=" icon-"]))::before {
+  background-color: var(--icon-color, currentColor);
 }
 
 :is([pgs~=icon], [pgs*="icon["]):where([pgs*="'icon-alignCenter'"]) {
@@ -2305,16 +2308,16 @@
 }
 
 @media (forced-colors: active) {
-  :is([pgs~=icon], [pgs*="icon["])::before,
-  :is([pgs~=icon], [pgs*="icon["])::after {
+  :is([pgs~=icon], [pgs*="icon["]):is([pgs*="'icon-"], [class^=icon-], [class*=" icon-"])::before,
+  :is([pgs~=icon], [pgs*="icon["]):is([pgs*="'icon-"], [class^=icon-], [class*=" icon-"])::after {
     background-color: CanvasText;
   }
-  :where(a) :is([pgs~=icon], [pgs*="icon["])::before,
-  :where(a) :is([pgs~=icon], [pgs*="icon["])::after {
+  :where(a) :is([pgs~=icon], [pgs*="icon["]):is([pgs*="'icon-"], [class^=icon-], [class*=" icon-"])::before,
+  :where(a) :is([pgs~=icon], [pgs*="icon["]):is([pgs*="'icon-"], [class^=icon-], [class*=" icon-"])::after {
     background-color: LinkText;
   }
-  :where(button) :is([pgs~=icon], [pgs*="icon["])::before,
-  :where(button) :is([pgs~=icon], [pgs*="icon["])::after {
+  :where(button) :is([pgs~=icon], [pgs*="icon["]):is([pgs*="'icon-"], [class^=icon-], [class*=" icon-"])::before,
+  :where(button) :is([pgs~=icon], [pgs*="icon["]):is([pgs*="'icon-"], [class^=icon-], [class*=" icon-"])::after {
     background-color: ButtonText;
   }
 }
