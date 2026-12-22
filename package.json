@@ -1,6 +1,6 @@
 {
     "name": "@marcix/myicons",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "description": "MyIcons: the full icon pack for mypgs, as inline SVG masks.",
     "style": "./dist/icons.css",
     "sass": "./scss/index.scss",
