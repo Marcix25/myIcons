@@ -1,9 +1,8 @@
 {
     "name": "@marcix/myicons",
-    "version": "2.0.0",
-    "description": "MyIcons: the full icon pack for mypgs, as inline SVG masks.",
-    "style": "./dist/icons.css",
-    "sass": "./scss/index.scss",
+    "version": "3.0.0",
+    "description": "MyIcons: the icon pack for mypgs, one variable font (weight 100-900, solid, outline, duotone) drawn from Lucide.",
+    "style": "./dist/icons.min.css",
     "publishConfig": {
         "access": "public"
     },
@@ -12,37 +11,36 @@
         "url": "git+https://github.com/Marcix25/myIcons.git"
     },
     "exports": {
+        ".": "./dist/icons.min.css",
         "./style.css": "./dist/icons.css",
         "./style.min.css": "./dist/icons.min.css",
-        "./scss": "./scss/index.scss",
-        "./scss/glyphs": "./scss/_glyphs.scss",
-        "./scss/icons": "./scss/_icons.scss",
-        "./svg/*": "./svg/*"
+        "./dist/*": "./dist/*",
+        "./svg/*": "./svg/*",
+        "./solid/*": "./solid/*",
+        "./package.json": "./package.json"
     },
     "files": [
-        "scss/",
-        "svg/",
         "dist/",
-        "scripts/",
+        "svg/",
+        "solid/",
+        "ICONS.md",
+        "LICENSE-ICONS.txt",
         "README.md"
     ],
     "scripts": {
-        "sync": "node scripts/sync-icons.js",
-        "build": "npm run sync && sass scss/index.scss dist/icons.css --no-source-map && sass scss/index.scss dist/icons.min.css --no-source-map --style=compressed",
-        "watch": "sass scss/index.scss dist/icons.css --no-source-map --watch",
+        "build": "python3 scripts/build.py && python3 scripts/package_icons.py",
+        "package": "python3 scripts/package_icons.py",
         "- GIT -": "",
         "syncmaster": "git fetch origin && git checkout master && git pull --ff-only origin master && git merge --no-edit origin/dev && git push origin master && git checkout dev",
         "syncmaster:commit": "printf 'Merge message: ' && IFS= read -r merge_message && test -n \"$merge_message\" && git fetch origin && git checkout master && git pull --ff-only origin master && git merge --no-ff origin/dev -m \"$merge_message\" && git push origin master && git checkout dev"
     },
     "keywords": [
         "icons",
-        "svg",
+        "icon-font",
+        "variable-font",
         "css",
-        "scss",
-        "mypgs"
+        "mypgs",
+        "lucide"
     ],
-    "license": "ISC",
-    "devDependencies": {
-        "sass": "~1.86.3"
-    }
+    "license": "ISC"
 }

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>myIcons · outline, piene e duotone</title>
+<link rel="stylesheet" href="myicons.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#182962;background:#f6f7fb;font:15px system-ui,sans-serif}
+main{width:min(1200px,92%);margin:2rem auto}
+h1{font-size:2rem;letter-spacing:-.05em;margin:0}
+p{margin:.5rem 0 1.25rem}
+fieldset{display:flex;align-items:center;gap:4px;flex-wrap:wrap;border:0;margin:0;padding:10px 0}
+form{padding:10px 0;background:#f6f7fb;position:sticky;top:0;z-index:1}
+label{cursor:pointer;position:relative}
+input[type=radio]{position:absolute;opacity:0}
+span{display:block;border-radius:8px;padding:.55rem .8rem;background:white}
+input:checked+span{background:#182962;color:white}
+input:focus-visible+span{outline:2px solid #6782fc;outline-offset:2px}
+section{margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:#dfe3ef;border:1px solid #dfe3ef;border-radius:12px;overflow:hidden}
+div{display:grid;grid-template-columns:repeat(3,1fr);justify-items:center;gap:14px 0;padding:24px 12px 16px;background:white}
+i{font-size:36px;line-height:1}
+code{grid-column:span 3;font-size:12px;color:#415174}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header label{background:white;border:1px solid #dfe3ef;border-radius:10px;padding:8px 12px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+input[type=color]{border:none;padding:0;width:30px;height:30px;background:none;cursor:pointer}
+input[type=range]{accent-color:#182962;width:clamp(90px,15vw,220px);cursor:pointer}
+output{font:13px monospace;color:#415174;text-transform:uppercase}
+output[for=opacity]{width:4ch;text-align:right}
+button{border:none;background:none;color:#182962;cursor:pointer;font:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:620px){
+header{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+header label{flex-wrap:wrap;padding:6px 8px;gap:5px}
+header label:last-of-type{grid-column:span 2}
+input[type=range]{flex:1}
+button{grid-column:span 2;justify-self:end;font-size:13px}
+fieldset{min-width:0}span{padding:.45rem}
+}
+@media(max-height:550px){form{position:static}}
+WEIGHTS
+</style>
+<main>
+<h1>myIcons</h1>
+<p>COUNT icone. Da sinistra, outline, piena e duotone.</p>
+<form>
+<header>
+<label><input id="primary" type="color" value="#182962">Principale <output for="primary"></output></label>
+<label><input id="secondary" type="color" value="#182962">Duotone <output for="secondary"></output></label>
+<label>Opacità <input id="opacity" type="range" min="0" max="100" value="32"><output for="opacity"></output></label>
+<button type="reset">Ripristina</button>
+</header>
+<fieldset aria-label="Spessore del contorno"><strong>font-weight&nbsp;</strong>OPTIONS</fieldset>
+</form>
+<section>
+CARDS
+</section>
+</main>
+<script>
+const controls = document.querySelector('form');
+const grid = document.querySelector('section');
+function updatePreview() {
+  for (const [id, property] of Object.entries({
+    primary: '--icon-color',
+    secondary: '--icon-duotone-color',
+    opacity: '--icon-duotone-opacity'
+  })) {
+    const value = document.getElementById(id).value + (id === 'opacity' ? '%' : '');
+    grid.style.setProperty(property, value);
+    controls.querySelector('output[for="' + id + '"]').value = value;
+  }
+}
+controls.addEventListener('input', updatePreview);
+controls.addEventListener('reset', () => requestAnimationFrame(updatePreview));
+updatePreview();
+</script>
+</html>

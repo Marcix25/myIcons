@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>myIcons · Piene, outline e duotone</title>
+<link rel="stylesheet" href="myicons.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#182962;background:#f6f7fb;font:15px system-ui,sans-serif}
+main{width:min(1200px,92%);margin:2rem auto}
+h1{font-size:2rem;letter-spacing:-.05em;margin:0}
+p{margin:.5rem 0 1.25rem}
+fieldset{display:flex;align-items:center;gap:4px;flex-wrap:wrap;border:0;margin:0;padding:10px 0}
+form{padding:10px 0;background:#f6f7fb;position:sticky;top:0;z-index:1}
+label{cursor:pointer;position:relative}
+input[type=radio]{position:absolute;opacity:0}
+span{display:block;border-radius:8px;padding:.55rem .8rem;background:white}
+input:checked+span{background:#182962;color:white}
+input:focus-visible+span{outline:2px solid #6782fc;outline-offset:2px}
+section{margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:#dfe3ef;border:1px solid #dfe3ef;border-radius:12px;overflow:hidden}
+div{display:grid;grid-template-columns:repeat(3,1fr);justify-items:center;gap:14px 0;padding:24px 12px 16px;background:white}
+i{font-size:36px;line-height:1}
+code{grid-column:span 3;font-size:12px;color:#415174}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header label{background:white;border:1px solid #dfe3ef;border-radius:10px;padding:8px 12px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+input[type=color]{border:none;padding:0;width:30px;height:30px;background:none;cursor:pointer}
+input[type=range]{accent-color:#182962;width:clamp(90px,15vw,220px);cursor:pointer}
+output{font:13px monospace;color:#415174;text-transform:uppercase}
+output[for=opacity]{width:4ch;text-align:right}
+button{border:none;background:none;color:#182962;cursor:pointer;font:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:620px){
+header{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+header label{flex-wrap:wrap;padding:6px 8px;gap:5px}
+header label:last-of-type{grid-column:span 2}
+input[type=range]{flex:1}
+button{grid-column:span 2;justify-self:end;font-size:13px}
+fieldset{min-width:0}span{padding:.45rem}
+}
+@media(max-height:550px){form{position:static}}
+form:has([value="100"]:checked) ~ section i{font-weight:100}
+form:has([value="200"]:checked) ~ section i{font-weight:200}
+form:has([value="300"]:checked) ~ section i{font-weight:300}
+form:has([value="400"]:checked) ~ section i{font-weight:400}
+form:has([value="500"]:checked) ~ section i{font-weight:500}
+form:has([value="600"]:checked) ~ section i{font-weight:600}
+form:has([value="700"]:checked) ~ section i{font-weight:700}
+form:has([value="800"]:checked) ~ section i{font-weight:800}
+form:has([value="900"]:checked) ~ section i{font-weight:900}
+</style>
+<main>
+<h1>myIcons</h1>
+<p>268 icone. Da sinistra, piena, outline e duotone.</p>
+<form>
+<header>
+<label><input id="primary" type="color" value="#182962">Principale <output for="primary"></output></label>
+<label><input id="secondary" type="color" value="#182962">Duotone <output for="secondary"></output></label>
+<label>Opacità <input id="opacity" type="range" min="0" max="100" value="32"><output for="opacity"></output></label>
+<button type="reset">Ripristina</button>
+</header>
+<fieldset aria-label="Spessore del contorno"><strong>font-weight&nbsp;</strong><label><input type="radio" name="w" value="100"><span>100</span></label><label><input type="radio" name="w" value="200"><span>200</span></label><label><input type="radio" name="w" value="300"><span>300</span></label><label><input type="radio" name="w" value="400" checked><span>400</span></label><label><input type="radio" name="w" value="500"><span>500</span></label><label><input type="radio" name="w" value="600"><span>600</span></label><label><input type="radio" name="w" value="700"><span>700</span></label><label><input type="radio" name="w" value="800"><span>800</span></label><label><input type="radio" name="w" value="900"><span>900</span></label></fieldset>
+</form>
+<section>
+<div><i pgs="icon['icon-alignCenter']" aria-hidden="true"></i><i pgs="icon['icon-alignCenter','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-alignCenter','iconDuotone']" aria-hidden="true"></i><code>alignCenter</code></div>
+<div><i pgs="icon['icon-alignLeft']" aria-hidden="true"></i><i pgs="icon['icon-alignLeft','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-alignLeft','iconDuotone']" aria-hidden="true"></i><code>alignLeft</code></div>
+<div><i pgs="icon['icon-alignRight']" aria-hidden="true"></i><i pgs="icon['icon-alignRight','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-alignRight','iconDuotone']" aria-hidden="true"></i><code>alignRight</code></div>
+<div><i pgs="icon['icon-anchor']" aria-hidden="true"></i><i pgs="icon['icon-anchor','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-anchor','iconDuotone']" aria-hidden="true"></i><code>anchor</code></div>
+<div><i pgs="icon['icon-archive']" aria-hidden="true"></i><i pgs="icon['icon-archive','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-archive','iconDuotone']" aria-hidden="true"></i><code>archive</code></div>
+<div><i pgs="icon['icon-arrowDown']" aria-hidden="true"></i><i pgs="icon['icon-arrowDown','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-arrowDown','iconDuotone']" aria-hidden="true"></i><code>arrowDown</code></div>
+<div><i pgs="icon['icon-arrowLeft']" aria-hidden="true"></i><i pgs="icon['icon-arrowLeft','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-arrowLeft','iconDuotone']" aria-hidden="true"></i><code>arrowLeft</code></div>
+<div><i pgs="icon['icon-arrowRight']" aria-hidden="true"></i><i pgs="icon['icon-arrowRight','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-arrowRight','iconDuotone']" aria-hidden="true"></i><code>arrowRight</code></div>
+<div><i pgs="icon['icon-arrowUp']" aria-hidden="true"></i><i pgs="icon['icon-arrowUp','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-arrowUp','iconDuotone']" aria-hidden="true"></i><code>arrowUp</code></div>
+<div><i pgs="icon['icon-at']" aria-hidden="true"></i><i pgs="icon['icon-at','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-at','iconDuotone']" aria-hidden="true"></i><code>at</code></div>
+<div><i pgs="icon['icon-backspace']" aria-hidden="true"></i><i pgs="icon['icon-backspace','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-backspace','iconDuotone']" aria-hidden="true"></i><code>backspace</code></div>
+<div><i pgs="icon['icon-bag']" aria-hidden="true"></i><i pgs="icon['icon-bag','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bag','iconDuotone']" aria-hidden="true"></i><code>bag</code></div>
+<div><i pgs="icon['icon-ban']" aria-hidden="true"></i><i pgs="icon['icon-ban','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-ban','iconDuotone']" aria-hidden="true"></i><code>ban</code></div>
+<div><i pgs="icon['icon-battery']" aria-hidden="true"></i><i pgs="icon['icon-battery','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-battery','iconDuotone']" aria-hidden="true"></i><code>battery</code></div>
+<div><i pgs="icon['icon-batteryCharging']" aria-hidden="true"></i><i pgs="icon['icon-batteryCharging','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-batteryCharging','iconDuotone']" aria-hidden="true"></i><code>batteryCharging</code></div>
+<div><i pgs="icon['icon-batteryFull']" aria-hidden="true"></i><i pgs="icon['icon-batteryFull','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-batteryFull','iconDuotone']" aria-hidden="true"></i><code>batteryFull</code></div>
+<div><i pgs="icon['icon-batteryHalf']" aria-hidden="true"></i><i pgs="icon['icon-batteryHalf','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-batteryHalf','iconDuotone']" aria-hidden="true"></i><code>batteryHalf</code></div>
+<div><i pgs="icon['icon-bell']" aria-hidden="true"></i><i pgs="icon['icon-bell','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bell','iconDuotone']" aria-hidden="true"></i><code>bell</code></div>
+<div><i pgs="icon['icon-bellSlash']" aria-hidden="true"></i><i pgs="icon['icon-bellSlash','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bellSlash','iconDuotone']" aria-hidden="true"></i><code>bellSlash</code></div>
+<div><i pgs="icon['icon-bluetooth']" aria-hidden="true"></i><i pgs="icon['icon-bluetooth','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bluetooth','iconDuotone']" aria-hidden="true"></i><code>bluetooth</code></div>
+<div><i pgs="icon['icon-bolt']" aria-hidden="true"></i><i pgs="icon['icon-bolt','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bolt','iconDuotone']" aria-hidden="true"></i><code>bolt</code></div>
+<div><i pgs="icon['icon-book']" aria-hidden="true"></i><i pgs="icon['icon-book','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-book','iconDuotone']" aria-hidden="true"></i><code>book</code></div>
+<div><i pgs="icon['icon-bookmark']" aria-hidden="true"></i><i pgs="icon['icon-bookmark','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bookmark','iconDuotone']" aria-hidden="true"></i><code>bookmark</code></div>
+<div><i pgs="icon['icon-bookOpen']" aria-hidden="true"></i><i pgs="icon['icon-bookOpen','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bookOpen','iconDuotone']" aria-hidden="true"></i><code>bookOpen</code></div>
+<div><i pgs="icon['icon-braces']" aria-hidden="true"></i><i pgs="icon['icon-braces','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-braces','iconDuotone']" aria-hidden="true"></i><code>braces</code></div>
+<div><i pgs="icon['icon-breadcrumb']" aria-hidden="true"></i><i pgs="icon['icon-breadcrumb','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-breadcrumb','iconDuotone']" aria-hidden="true"></i><code>breadcrumb</code></div>
+<div><i pgs="icon['icon-briefcase']" aria-hidden="true"></i><i pgs="icon['icon-briefcase','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-briefcase','iconDuotone']" aria-hidden="true"></i><code>briefcase</code></div>
+<div><i pgs="icon['icon-browser']" aria-hidden="true"></i><i pgs="icon['icon-browser','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-browser','iconDuotone']" aria-hidden="true"></i><code>browser</code></div>
+<div><i pgs="icon['icon-bug']" aria-hidden="true"></i><i pgs="icon['icon-bug','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bug','iconDuotone']" aria-hidden="true"></i><code>bug</code></div>
+<div><i pgs="icon['icon-building']" aria-hidden="true"></i><i pgs="icon['icon-building','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-building','iconDuotone']" aria-hidden="true"></i><code>building</code></div>
+<div><i pgs="icon['icon-bus']" aria-hidden="true"></i><i pgs="icon['icon-bus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-bus','iconDuotone']" aria-hidden="true"></i><code>bus</code></div>
+<div><i pgs="icon['icon-calculator']" aria-hidden="true"></i><i pgs="icon['icon-calculator','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-calculator','iconDuotone']" aria-hidden="true"></i><code>calculator</code></div>
+<div><i pgs="icon['icon-calendar']" aria-hidden="true"></i><i pgs="icon['icon-calendar','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-calendar','iconDuotone']" aria-hidden="true"></i><code>calendar</code></div>
+<div><i pgs="icon['icon-calendarCheck']" aria-hidden="true"></i><i pgs="icon['icon-calendarCheck','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-calendarCheck','iconDuotone']" aria-hidden="true"></i><code>calendarCheck</code></div>
+<div><i pgs="icon['icon-calendarPlus']" aria-hidden="true"></i><i pgs="icon['icon-calendarPlus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-calendarPlus','iconDuotone']" aria-hidden="true"></i><code>calendarPlus</code></div>
+<div><i pgs="icon['icon-calendarXmark']" aria-hidden="true"></i><i pgs="icon['icon-calendarXmark','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-calendarXmark','iconDuotone']" aria-hidden="true"></i><code>calendarXmark</code></div>
+<div><i pgs="icon['icon-camera']" aria-hidden="true"></i><i pgs="icon['icon-camera','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-camera','iconDuotone']" aria-hidden="true"></i><code>camera</code></div>
+<div><i pgs="icon['icon-canvasEdit']" aria-hidden="true"></i><i pgs="icon['icon-canvasEdit','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-canvasEdit','iconDuotone']" aria-hidden="true"></i><code>canvasEdit</code></div>
+<div><i pgs="icon['icon-car']" aria-hidden="true"></i><i pgs="icon['icon-car','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-car','iconDuotone']" aria-hidden="true"></i><code>car</code></div>
+<div><i pgs="icon['icon-caretDown']" aria-hidden="true"></i><i pgs="icon['icon-caretDown','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-caretDown','iconDuotone']" aria-hidden="true"></i><code>caretDown</code></div>
+<div><i pgs="icon['icon-caretLeft']" aria-hidden="true"></i><i pgs="icon['icon-caretLeft','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-caretLeft','iconDuotone']" aria-hidden="true"></i><code>caretLeft</code></div>
+<div><i pgs="icon['icon-caretRight']" aria-hidden="true"></i><i pgs="icon['icon-caretRight','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-caretRight','iconDuotone']" aria-hidden="true"></i><code>caretRight</code></div>
+<div><i pgs="icon['icon-caretUp']" aria-hidden="true"></i><i pgs="icon['icon-caretUp','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-caretUp','iconDuotone']" aria-hidden="true"></i><code>caretUp</code></div>
+<div><i pgs="icon['icon-cart']" aria-hidden="true"></i><i pgs="icon['icon-cart','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cart','iconDuotone']" aria-hidden="true"></i><code>cart</code></div>
+<div><i pgs="icon['icon-chartBar']" aria-hidden="true"></i><i pgs="icon['icon-chartBar','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-chartBar','iconDuotone']" aria-hidden="true"></i><code>chartBar</code></div>
+<div><i pgs="icon['icon-chatBubble']" aria-hidden="true"></i><i pgs="icon['icon-chatBubble','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-chatBubble','iconDuotone']" aria-hidden="true"></i><code>chatBubble</code></div>
+<div><i pgs="icon['icon-check']" aria-hidden="true"></i><i pgs="icon['icon-check','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-check','iconDuotone']" aria-hidden="true"></i><code>check</code></div>
+<div><i pgs="icon['icon-checkbox']" aria-hidden="true"></i><i pgs="icon['icon-checkbox','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-checkbox','iconDuotone']" aria-hidden="true"></i><code>checkbox</code></div>
+<div><i pgs="icon['icon-checkDouble']" aria-hidden="true"></i><i pgs="icon['icon-checkDouble','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-checkDouble','iconDuotone']" aria-hidden="true"></i><code>checkDouble</code></div>
+<div><i pgs="icon['icon-chevronDown']" aria-hidden="true"></i><i pgs="icon['icon-chevronDown','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-chevronDown','iconDuotone']" aria-hidden="true"></i><code>chevronDown</code></div>
+<div><i pgs="icon['icon-chevronLeft']" aria-hidden="true"></i><i pgs="icon['icon-chevronLeft','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-chevronLeft','iconDuotone']" aria-hidden="true"></i><code>chevronLeft</code></div>
+<div><i pgs="icon['icon-chevronRight']" aria-hidden="true"></i><i pgs="icon['icon-chevronRight','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-chevronRight','iconDuotone']" aria-hidden="true"></i><code>chevronRight</code></div>
+<div><i pgs="icon['icon-chevronUp']" aria-hidden="true"></i><i pgs="icon['icon-chevronUp','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-chevronUp','iconDuotone']" aria-hidden="true"></i><code>chevronUp</code></div>
+<div><i pgs="icon['icon-circle']" aria-hidden="true"></i><i pgs="icon['icon-circle','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circle','iconDuotone']" aria-hidden="true"></i><code>circle</code></div>
+<div><i pgs="icon['icon-circleCheck']" aria-hidden="true"></i><i pgs="icon['icon-circleCheck','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circleCheck','iconDuotone']" aria-hidden="true"></i><code>circleCheck</code></div>
+<div><i pgs="icon['icon-circleInfo']" aria-hidden="true"></i><i pgs="icon['icon-circleInfo','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circleInfo','iconDuotone']" aria-hidden="true"></i><code>circleInfo</code></div>
+<div><i pgs="icon['icon-circleMinus']" aria-hidden="true"></i><i pgs="icon['icon-circleMinus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circleMinus','iconDuotone']" aria-hidden="true"></i><code>circleMinus</code></div>
+<div><i pgs="icon['icon-circlePause']" aria-hidden="true"></i><i pgs="icon['icon-circlePause','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circlePause','iconDuotone']" aria-hidden="true"></i><code>circlePause</code></div>
+<div><i pgs="icon['icon-circlePlay']" aria-hidden="true"></i><i pgs="icon['icon-circlePlay','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circlePlay','iconDuotone']" aria-hidden="true"></i><code>circlePlay</code></div>
+<div><i pgs="icon['icon-circlePlus']" aria-hidden="true"></i><i pgs="icon['icon-circlePlus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circlePlus','iconDuotone']" aria-hidden="true"></i><code>circlePlus</code></div>
+<div><i pgs="icon['icon-circleQuestion']" aria-hidden="true"></i><i pgs="icon['icon-circleQuestion','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circleQuestion','iconDuotone']" aria-hidden="true"></i><code>circleQuestion</code></div>
+<div><i pgs="icon['icon-circleStop']" aria-hidden="true"></i><i pgs="icon['icon-circleStop','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circleStop','iconDuotone']" aria-hidden="true"></i><code>circleStop</code></div>
+<div><i pgs="icon['icon-circleXmark']" aria-hidden="true"></i><i pgs="icon['icon-circleXmark','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-circleXmark','iconDuotone']" aria-hidden="true"></i><code>circleXmark</code></div>
+<div><i pgs="icon['icon-clipboard']" aria-hidden="true"></i><i pgs="icon['icon-clipboard','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-clipboard','iconDuotone']" aria-hidden="true"></i><code>clipboard</code></div>
+<div><i pgs="icon['icon-clipboardCheck']" aria-hidden="true"></i><i pgs="icon['icon-clipboardCheck','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-clipboardCheck','iconDuotone']" aria-hidden="true"></i><code>clipboardCheck</code></div>
+<div><i pgs="icon['icon-clipboardList']" aria-hidden="true"></i><i pgs="icon['icon-clipboardList','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-clipboardList','iconDuotone']" aria-hidden="true"></i><code>clipboardList</code></div>
+<div><i pgs="icon['icon-clock']" aria-hidden="true"></i><i pgs="icon['icon-clock','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-clock','iconDuotone']" aria-hidden="true"></i><code>clock</code></div>
+<div><i pgs="icon['icon-close']" aria-hidden="true"></i><i pgs="icon['icon-close','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-close','iconDuotone']" aria-hidden="true"></i><code>close</code></div>
+<div><i pgs="icon['icon-cloud']" aria-hidden="true"></i><i pgs="icon['icon-cloud','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cloud','iconDuotone']" aria-hidden="true"></i><code>cloud</code></div>
+<div><i pgs="icon['icon-cloudDownload']" aria-hidden="true"></i><i pgs="icon['icon-cloudDownload','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cloudDownload','iconDuotone']" aria-hidden="true"></i><code>cloudDownload</code></div>
+<div><i pgs="icon['icon-cloudRain']" aria-hidden="true"></i><i pgs="icon['icon-cloudRain','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cloudRain','iconDuotone']" aria-hidden="true"></i><code>cloudRain</code></div>
+<div><i pgs="icon['icon-cloudUpload']" aria-hidden="true"></i><i pgs="icon['icon-cloudUpload','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cloudUpload','iconDuotone']" aria-hidden="true"></i><code>cloudUpload</code></div>
+<div><i pgs="icon['icon-code']" aria-hidden="true"></i><i pgs="icon['icon-code','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-code','iconDuotone']" aria-hidden="true"></i><code>code</code></div>
+<div><i pgs="icon['icon-columns']" aria-hidden="true"></i><i pgs="icon['icon-columns','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-columns','iconDuotone']" aria-hidden="true"></i><code>columns</code></div>
+<div><i pgs="icon['icon-compass']" aria-hidden="true"></i><i pgs="icon['icon-compass','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-compass','iconDuotone']" aria-hidden="true"></i><code>compass</code></div>
+<div><i pgs="icon['icon-compress']" aria-hidden="true"></i><i pgs="icon['icon-compress','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-compress','iconDuotone']" aria-hidden="true"></i><code>compress</code></div>
+<div><i pgs="icon['icon-cookie']" aria-hidden="true"></i><i pgs="icon['icon-cookie','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cookie','iconDuotone']" aria-hidden="true"></i><code>cookie</code></div>
+<div><i pgs="icon['icon-copy']" aria-hidden="true"></i><i pgs="icon['icon-copy','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-copy','iconDuotone']" aria-hidden="true"></i><code>copy</code></div>
+<div><i pgs="icon['icon-cpu']" aria-hidden="true"></i><i pgs="icon['icon-cpu','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cpu','iconDuotone']" aria-hidden="true"></i><code>cpu</code></div>
+<div><i pgs="icon['icon-creditCard']" aria-hidden="true"></i><i pgs="icon['icon-creditCard','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-creditCard','iconDuotone']" aria-hidden="true"></i><code>creditCard</code></div>
+<div><i pgs="icon['icon-crown']" aria-hidden="true"></i><i pgs="icon['icon-crown','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-crown','iconDuotone']" aria-hidden="true"></i><code>crown</code></div>
+<div><i pgs="icon['icon-cube']" aria-hidden="true"></i><i pgs="icon['icon-cube','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cube','iconDuotone']" aria-hidden="true"></i><code>cube</code></div>
+<div><i pgs="icon['icon-cup']" aria-hidden="true"></i><i pgs="icon['icon-cup','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-cup','iconDuotone']" aria-hidden="true"></i><code>cup</code></div>
+<div><i pgs="icon['icon-database']" aria-hidden="true"></i><i pgs="icon['icon-database','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-database','iconDuotone']" aria-hidden="true"></i><code>database</code></div>
+<div><i pgs="icon['icon-diamond']" aria-hidden="true"></i><i pgs="icon['icon-diamond','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-diamond','iconDuotone']" aria-hidden="true"></i><code>diamond</code></div>
+<div><i pgs="icon['icon-dice']" aria-hidden="true"></i><i pgs="icon['icon-dice','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-dice','iconDuotone']" aria-hidden="true"></i><code>dice</code></div>
+<div><i pgs="icon['icon-download']" aria-hidden="true"></i><i pgs="icon['icon-download','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-download','iconDuotone']" aria-hidden="true"></i><code>download</code></div>
+<div><i pgs="icon['icon-droplet']" aria-hidden="true"></i><i pgs="icon['icon-droplet','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-droplet','iconDuotone']" aria-hidden="true"></i><code>droplet</code></div>
+<div><i pgs="icon['icon-dumbbell']" aria-hidden="true"></i><i pgs="icon['icon-dumbbell','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-dumbbell','iconDuotone']" aria-hidden="true"></i><code>dumbbell</code></div>
+<div><i pgs="icon['icon-ellipsis']" aria-hidden="true"></i><i pgs="icon['icon-ellipsis','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-ellipsis','iconDuotone']" aria-hidden="true"></i><code>ellipsis</code></div>
+<div><i pgs="icon['icon-ellipsisVertical']" aria-hidden="true"></i><i pgs="icon['icon-ellipsisVertical','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-ellipsisVertical','iconDuotone']" aria-hidden="true"></i><code>ellipsisVertical</code></div>
+<div><i pgs="icon['icon-envelope']" aria-hidden="true"></i><i pgs="icon['icon-envelope','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-envelope','iconDuotone']" aria-hidden="true"></i><code>envelope</code></div>
+<div><i pgs="icon['icon-eraser']" aria-hidden="true"></i><i pgs="icon['icon-eraser','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-eraser','iconDuotone']" aria-hidden="true"></i><code>eraser</code></div>
+<div><i pgs="icon['icon-expand']" aria-hidden="true"></i><i pgs="icon['icon-expand','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-expand','iconDuotone']" aria-hidden="true"></i><code>expand</code></div>
+<div><i pgs="icon['icon-externalLink']" aria-hidden="true"></i><i pgs="icon['icon-externalLink','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-externalLink','iconDuotone']" aria-hidden="true"></i><code>externalLink</code></div>
+<div><i pgs="icon['icon-eye']" aria-hidden="true"></i><i pgs="icon['icon-eye','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-eye','iconDuotone']" aria-hidden="true"></i><code>eye</code></div>
+<div><i pgs="icon['icon-eyeSlash']" aria-hidden="true"></i><i pgs="icon['icon-eyeSlash','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-eyeSlash','iconDuotone']" aria-hidden="true"></i><code>eyeSlash</code></div>
+<div><i pgs="icon['icon-fastForward']" aria-hidden="true"></i><i pgs="icon['icon-fastForward','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-fastForward','iconDuotone']" aria-hidden="true"></i><code>fastForward</code></div>
+<div><i pgs="icon['icon-file']" aria-hidden="true"></i><i pgs="icon['icon-file','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-file','iconDuotone']" aria-hidden="true"></i><code>file</code></div>
+<div><i pgs="icon['icon-fileCheck']" aria-hidden="true"></i><i pgs="icon['icon-fileCheck','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-fileCheck','iconDuotone']" aria-hidden="true"></i><code>fileCheck</code></div>
+<div><i pgs="icon['icon-filePlus']" aria-hidden="true"></i><i pgs="icon['icon-filePlus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-filePlus','iconDuotone']" aria-hidden="true"></i><code>filePlus</code></div>
+<div><i pgs="icon['icon-fileText']" aria-hidden="true"></i><i pgs="icon['icon-fileText','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-fileText','iconDuotone']" aria-hidden="true"></i><code>fileText</code></div>
+<div><i pgs="icon['icon-film']" aria-hidden="true"></i><i pgs="icon['icon-film','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-film','iconDuotone']" aria-hidden="true"></i><code>film</code></div>
+<div><i pgs="icon['icon-filter']" aria-hidden="true"></i><i pgs="icon['icon-filter','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-filter','iconDuotone']" aria-hidden="true"></i><code>filter</code></div>
+<div><i pgs="icon['icon-filterLines']" aria-hidden="true"></i><i pgs="icon['icon-filterLines','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-filterLines','iconDuotone']" aria-hidden="true"></i><code>filterLines</code></div>
+<div><i pgs="icon['icon-firstAid']" aria-hidden="true"></i><i pgs="icon['icon-firstAid','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-firstAid','iconDuotone']" aria-hidden="true"></i><code>firstAid</code></div>
+<div><i pgs="icon['icon-flag']" aria-hidden="true"></i><i pgs="icon['icon-flag','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-flag','iconDuotone']" aria-hidden="true"></i><code>flag</code></div>
+<div><i pgs="icon['icon-flower']" aria-hidden="true"></i><i pgs="icon['icon-flower','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-flower','iconDuotone']" aria-hidden="true"></i><code>flower</code></div>
+<div><i pgs="icon['icon-folder']" aria-hidden="true"></i><i pgs="icon['icon-folder','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-folder','iconDuotone']" aria-hidden="true"></i><code>folder</code></div>
+<div><i pgs="icon['icon-folderOpen']" aria-hidden="true"></i><i pgs="icon['icon-folderOpen','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-folderOpen','iconDuotone']" aria-hidden="true"></i><code>folderOpen</code></div>
+<div><i pgs="icon['icon-folderPlus']" aria-hidden="true"></i><i pgs="icon['icon-folderPlus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-folderPlus','iconDuotone']" aria-hidden="true"></i><code>folderPlus</code></div>
+<div><i pgs="icon['icon-footer']" aria-hidden="true"></i><i pgs="icon['icon-footer','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-footer','iconDuotone']" aria-hidden="true"></i><code>footer</code></div>
+<div><i pgs="icon['icon-formEdit']" aria-hidden="true"></i><i pgs="icon['icon-formEdit','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-formEdit','iconDuotone']" aria-hidden="true"></i><code>formEdit</code></div>
+<div><i pgs="icon['icon-gamepad']" aria-hidden="true"></i><i pgs="icon['icon-gamepad','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gamepad','iconDuotone']" aria-hidden="true"></i><code>gamepad</code></div>
+<div><i pgs="icon['icon-gear']" aria-hidden="true"></i><i pgs="icon['icon-gear','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gear','iconDuotone']" aria-hidden="true"></i><code>gear</code></div>
+<div><i pgs="icon['icon-gift']" aria-hidden="true"></i><i pgs="icon['icon-gift','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gift','iconDuotone']" aria-hidden="true"></i><code>gift</code></div>
+<div><i pgs="icon['icon-gitBranch']" aria-hidden="true"></i><i pgs="icon['icon-gitBranch','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gitBranch','iconDuotone']" aria-hidden="true"></i><code>gitBranch</code></div>
+<div><i pgs="icon['icon-gitCommit']" aria-hidden="true"></i><i pgs="icon['icon-gitCommit','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gitCommit','iconDuotone']" aria-hidden="true"></i><code>gitCommit</code></div>
+<div><i pgs="icon['icon-gitMerge']" aria-hidden="true"></i><i pgs="icon['icon-gitMerge','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gitMerge','iconDuotone']" aria-hidden="true"></i><code>gitMerge</code></div>
+<div><i pgs="icon['icon-gitPullRequest']" aria-hidden="true"></i><i pgs="icon['icon-gitPullRequest','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gitPullRequest','iconDuotone']" aria-hidden="true"></i><code>gitPullRequest</code></div>
+<div><i pgs="icon['icon-globe']" aria-hidden="true"></i><i pgs="icon['icon-globe','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-globe','iconDuotone']" aria-hidden="true"></i><code>globe</code></div>
+<div><i pgs="icon['icon-grid']" aria-hidden="true"></i><i pgs="icon['icon-grid','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-grid','iconDuotone']" aria-hidden="true"></i><code>grid</code></div>
+<div><i pgs="icon['icon-gridLayout']" aria-hidden="true"></i><i pgs="icon['icon-gridLayout','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-gridLayout','iconDuotone']" aria-hidden="true"></i><code>gridLayout</code></div>
+<div><i pgs="icon['icon-hamburger']" aria-hidden="true"></i><i pgs="icon['icon-hamburger','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-hamburger','iconDuotone']" aria-hidden="true"></i><code>hamburger</code></div>
+<div><i pgs="icon['icon-hamburgerTwo']" aria-hidden="true"></i><i pgs="icon['icon-hamburgerTwo','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-hamburgerTwo','iconDuotone']" aria-hidden="true"></i><code>hamburgerTwo</code></div>
+<div><i pgs="icon['icon-hashtag']" aria-hidden="true"></i><i pgs="icon['icon-hashtag','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-hashtag','iconDuotone']" aria-hidden="true"></i><code>hashtag</code></div>
+<div><i pgs="icon['icon-header']" aria-hidden="true"></i><i pgs="icon['icon-header','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-header','iconDuotone']" aria-hidden="true"></i><code>header</code></div>
+<div><i pgs="icon['icon-headphones']" aria-hidden="true"></i><i pgs="icon['icon-headphones','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-headphones','iconDuotone']" aria-hidden="true"></i><code>headphones</code></div>
+<div><i pgs="icon['icon-heart']" aria-hidden="true"></i><i pgs="icon['icon-heart','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-heart','iconDuotone']" aria-hidden="true"></i><code>heart</code></div>
+<div><i pgs="icon['icon-history']" aria-hidden="true"></i><i pgs="icon['icon-history','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-history','iconDuotone']" aria-hidden="true"></i><code>history</code></div>
+<div><i pgs="icon['icon-home']" aria-hidden="true"></i><i pgs="icon['icon-home','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-home','iconDuotone']" aria-hidden="true"></i><code>home</code></div>
+<div><i pgs="icon['icon-hourglass']" aria-hidden="true"></i><i pgs="icon['icon-hourglass','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-hourglass','iconDuotone']" aria-hidden="true"></i><code>hourglass</code></div>
+<div><i pgs="icon['icon-icons']" aria-hidden="true"></i><i pgs="icon['icon-icons','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-icons','iconDuotone']" aria-hidden="true"></i><code>icons</code></div>
+<div><i pgs="icon['icon-idCard']" aria-hidden="true"></i><i pgs="icon['icon-idCard','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-idCard','iconDuotone']" aria-hidden="true"></i><code>idCard</code></div>
+<div><i pgs="icon['icon-image']" aria-hidden="true"></i><i pgs="icon['icon-image','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-image','iconDuotone']" aria-hidden="true"></i><code>image</code></div>
+<div><i pgs="icon['icon-images']" aria-hidden="true"></i><i pgs="icon['icon-images','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-images','iconDuotone']" aria-hidden="true"></i><code>images</code></div>
+<div><i pgs="icon['icon-inbox']" aria-hidden="true"></i><i pgs="icon['icon-inbox','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-inbox','iconDuotone']" aria-hidden="true"></i><code>inbox</code></div>
+<div><i pgs="icon['icon-key']" aria-hidden="true"></i><i pgs="icon['icon-key','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-key','iconDuotone']" aria-hidden="true"></i><code>key</code></div>
+<div><i pgs="icon['icon-keyboard']" aria-hidden="true"></i><i pgs="icon['icon-keyboard','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-keyboard','iconDuotone']" aria-hidden="true"></i><code>keyboard</code></div>
+<div><i pgs="icon['icon-language']" aria-hidden="true"></i><i pgs="icon['icon-language','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-language','iconDuotone']" aria-hidden="true"></i><code>language</code></div>
+<div><i pgs="icon['icon-laptop']" aria-hidden="true"></i><i pgs="icon['icon-laptop','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-laptop','iconDuotone']" aria-hidden="true"></i><code>laptop</code></div>
+<div><i pgs="icon['icon-layers']" aria-hidden="true"></i><i pgs="icon['icon-layers','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-layers','iconDuotone']" aria-hidden="true"></i><code>layers</code></div>
+<div><i pgs="icon['icon-layout']" aria-hidden="true"></i><i pgs="icon['icon-layout','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-layout','iconDuotone']" aria-hidden="true"></i><code>layout</code></div>
+<div><i pgs="icon['icon-leaf']" aria-hidden="true"></i><i pgs="icon['icon-leaf','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-leaf','iconDuotone']" aria-hidden="true"></i><code>leaf</code></div>
+<div><i pgs="icon['icon-lightbulb']" aria-hidden="true"></i><i pgs="icon['icon-lightbulb','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-lightbulb','iconDuotone']" aria-hidden="true"></i><code>lightbulb</code></div>
+<div><i pgs="icon['icon-link']" aria-hidden="true"></i><i pgs="icon['icon-link','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-link','iconDuotone']" aria-hidden="true"></i><code>link</code></div>
+<div><i pgs="icon['icon-linkSlash']" aria-hidden="true"></i><i pgs="icon['icon-linkSlash','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-linkSlash','iconDuotone']" aria-hidden="true"></i><code>linkSlash</code></div>
+<div><i pgs="icon['icon-list']" aria-hidden="true"></i><i pgs="icon['icon-list','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-list','iconDuotone']" aria-hidden="true"></i><code>list</code></div>
+<div><i pgs="icon['icon-locationCrosshairs']" aria-hidden="true"></i><i pgs="icon['icon-locationCrosshairs','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-locationCrosshairs','iconDuotone']" aria-hidden="true"></i><code>locationCrosshairs</code></div>
+<div><i pgs="icon['icon-lock']" aria-hidden="true"></i><i pgs="icon['icon-lock','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-lock','iconDuotone']" aria-hidden="true"></i><code>lock</code></div>
+<div><i pgs="icon['icon-login']" aria-hidden="true"></i><i pgs="icon['icon-login','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-login','iconDuotone']" aria-hidden="true"></i><code>login</code></div>
+<div><i pgs="icon['icon-logout']" aria-hidden="true"></i><i pgs="icon['icon-logout','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-logout','iconDuotone']" aria-hidden="true"></i><code>logout</code></div>
+<div><i pgs="icon['icon-magnet']" aria-hidden="true"></i><i pgs="icon['icon-magnet','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-magnet','iconDuotone']" aria-hidden="true"></i><code>magnet</code></div>
+<div><i pgs="icon['icon-magnifyingGlass']" aria-hidden="true"></i><i pgs="icon['icon-magnifyingGlass','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-magnifyingGlass','iconDuotone']" aria-hidden="true"></i><code>magnifyingGlass</code></div>
+<div><i pgs="icon['icon-map']" aria-hidden="true"></i><i pgs="icon['icon-map','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-map','iconDuotone']" aria-hidden="true"></i><code>map</code></div>
+<div><i pgs="icon['icon-mapPin']" aria-hidden="true"></i><i pgs="icon['icon-mapPin','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-mapPin','iconDuotone']" aria-hidden="true"></i><code>mapPin</code></div>
+<div><i pgs="icon['icon-medal']" aria-hidden="true"></i><i pgs="icon['icon-medal','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-medal','iconDuotone']" aria-hidden="true"></i><code>medal</code></div>
+<div><i pgs="icon['icon-microphone']" aria-hidden="true"></i><i pgs="icon['icon-microphone','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-microphone','iconDuotone']" aria-hidden="true"></i><code>microphone</code></div>
+<div><i pgs="icon['icon-microphoneSlash']" aria-hidden="true"></i><i pgs="icon['icon-microphoneSlash','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-microphoneSlash','iconDuotone']" aria-hidden="true"></i><code>microphoneSlash</code></div>
+<div><i pgs="icon['icon-minus']" aria-hidden="true"></i><i pgs="icon['icon-minus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-minus','iconDuotone']" aria-hidden="true"></i><code>minus</code></div>
+<div><i pgs="icon['icon-mobile']" aria-hidden="true"></i><i pgs="icon['icon-mobile','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-mobile','iconDuotone']" aria-hidden="true"></i><code>mobile</code></div>
+<div><i pgs="icon['icon-modal']" aria-hidden="true"></i><i pgs="icon['icon-modal','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-modal','iconDuotone']" aria-hidden="true"></i><code>modal</code></div>
+<div><i pgs="icon['icon-monitor']" aria-hidden="true"></i><i pgs="icon['icon-monitor','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-monitor','iconDuotone']" aria-hidden="true"></i><code>monitor</code></div>
+<div><i pgs="icon['icon-moon']" aria-hidden="true"></i><i pgs="icon['icon-moon','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-moon','iconDuotone']" aria-hidden="true"></i><code>moon</code></div>
+<div><i pgs="icon['icon-mountain']" aria-hidden="true"></i><i pgs="icon['icon-mountain','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-mountain','iconDuotone']" aria-hidden="true"></i><code>mountain</code></div>
+<div><i pgs="icon['icon-mouse']" aria-hidden="true"></i><i pgs="icon['icon-mouse','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-mouse','iconDuotone']" aria-hidden="true"></i><code>mouse</code></div>
+<div><i pgs="icon['icon-move']" aria-hidden="true"></i><i pgs="icon['icon-move','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-move','iconDuotone']" aria-hidden="true"></i><code>move</code></div>
+<div><i pgs="icon['icon-music']" aria-hidden="true"></i><i pgs="icon['icon-music','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-music','iconDuotone']" aria-hidden="true"></i><code>music</code></div>
+<div><i pgs="icon['icon-newspaper']" aria-hidden="true"></i><i pgs="icon['icon-newspaper','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-newspaper','iconDuotone']" aria-hidden="true"></i><code>newspaper</code></div>
+<div><i pgs="icon['icon-note']" aria-hidden="true"></i><i pgs="icon['icon-note','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-note','iconDuotone']" aria-hidden="true"></i><code>note</code></div>
+<div><i pgs="icon['icon-palette']" aria-hidden="true"></i><i pgs="icon['icon-palette','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-palette','iconDuotone']" aria-hidden="true"></i><code>palette</code></div>
+<div><i pgs="icon['icon-paperclip']" aria-hidden="true"></i><i pgs="icon['icon-paperclip','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-paperclip','iconDuotone']" aria-hidden="true"></i><code>paperclip</code></div>
+<div><i pgs="icon['icon-pause']" aria-hidden="true"></i><i pgs="icon['icon-pause','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-pause','iconDuotone']" aria-hidden="true"></i><code>pause</code></div>
+<div><i pgs="icon['icon-paw']" aria-hidden="true"></i><i pgs="icon['icon-paw','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-paw','iconDuotone']" aria-hidden="true"></i><code>paw</code></div>
+<div><i pgs="icon['icon-pencil']" aria-hidden="true"></i><i pgs="icon['icon-pencil','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-pencil','iconDuotone']" aria-hidden="true"></i><code>pencil</code></div>
+<div><i pgs="icon['icon-percent']" aria-hidden="true"></i><i pgs="icon['icon-percent','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-percent','iconDuotone']" aria-hidden="true"></i><code>percent</code></div>
+<div><i pgs="icon['icon-phone']" aria-hidden="true"></i><i pgs="icon['icon-phone','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-phone','iconDuotone']" aria-hidden="true"></i><code>phone</code></div>
+<div><i pgs="icon['icon-phoneCall']" aria-hidden="true"></i><i pgs="icon['icon-phoneCall','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-phoneCall','iconDuotone']" aria-hidden="true"></i><code>phoneCall</code></div>
+<div><i pgs="icon['icon-pill']" aria-hidden="true"></i><i pgs="icon['icon-pill','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-pill','iconDuotone']" aria-hidden="true"></i><code>pill</code></div>
+<div><i pgs="icon['icon-pin']" aria-hidden="true"></i><i pgs="icon['icon-pin','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-pin','iconDuotone']" aria-hidden="true"></i><code>pin</code></div>
+<div><i pgs="icon['icon-pizza']" aria-hidden="true"></i><i pgs="icon['icon-pizza','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-pizza','iconDuotone']" aria-hidden="true"></i><code>pizza</code></div>
+<div><i pgs="icon['icon-play']" aria-hidden="true"></i><i pgs="icon['icon-play','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-play','iconDuotone']" aria-hidden="true"></i><code>play</code></div>
+<div><i pgs="icon['icon-plug']" aria-hidden="true"></i><i pgs="icon['icon-plug','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-plug','iconDuotone']" aria-hidden="true"></i><code>plug</code></div>
+<div><i pgs="icon['icon-plus']" aria-hidden="true"></i><i pgs="icon['icon-plus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-plus','iconDuotone']" aria-hidden="true"></i><code>plus</code></div>
+<div><i pgs="icon['icon-power']" aria-hidden="true"></i><i pgs="icon['icon-power','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-power','iconDuotone']" aria-hidden="true"></i><code>power</code></div>
+<div><i pgs="icon['icon-print']" aria-hidden="true"></i><i pgs="icon['icon-print','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-print','iconDuotone']" aria-hidden="true"></i><code>print</code></div>
+<div><i pgs="icon['icon-puzzle']" aria-hidden="true"></i><i pgs="icon['icon-puzzle','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-puzzle','iconDuotone']" aria-hidden="true"></i><code>puzzle</code></div>
+<div><i pgs="icon['icon-quote']" aria-hidden="true"></i><i pgs="icon['icon-quote','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-quote','iconDuotone']" aria-hidden="true"></i><code>quote</code></div>
+<div><i pgs="icon['icon-radio']" aria-hidden="true"></i><i pgs="icon['icon-radio','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-radio','iconDuotone']" aria-hidden="true"></i><code>radio</code></div>
+<div><i pgs="icon['icon-receipt']" aria-hidden="true"></i><i pgs="icon['icon-receipt','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-receipt','iconDuotone']" aria-hidden="true"></i><code>receipt</code></div>
+<div><i pgs="icon['icon-redo']" aria-hidden="true"></i><i pgs="icon['icon-redo','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-redo','iconDuotone']" aria-hidden="true"></i><code>redo</code></div>
+<div><i pgs="icon['icon-refresh']" aria-hidden="true"></i><i pgs="icon['icon-refresh','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-refresh','iconDuotone']" aria-hidden="true"></i><code>refresh</code></div>
+<div><i pgs="icon['icon-reply']" aria-hidden="true"></i><i pgs="icon['icon-reply','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-reply','iconDuotone']" aria-hidden="true"></i><code>reply</code></div>
+<div><i pgs="icon['icon-rewind']" aria-hidden="true"></i><i pgs="icon['icon-rewind','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-rewind','iconDuotone']" aria-hidden="true"></i><code>rewind</code></div>
+<div><i pgs="icon['icon-rocket']" aria-hidden="true"></i><i pgs="icon['icon-rocket','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-rocket','iconDuotone']" aria-hidden="true"></i><code>rocket</code></div>
+<div><i pgs="icon['icon-ruler']" aria-hidden="true"></i><i pgs="icon['icon-ruler','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-ruler','iconDuotone']" aria-hidden="true"></i><code>ruler</code></div>
+<div><i pgs="icon['icon-rulerAngle']" aria-hidden="true"></i><i pgs="icon['icon-rulerAngle','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-rulerAngle','iconDuotone']" aria-hidden="true"></i><code>rulerAngle</code></div>
+<div><i pgs="icon['icon-rulerStraight']" aria-hidden="true"></i><i pgs="icon['icon-rulerStraight','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-rulerStraight','iconDuotone']" aria-hidden="true"></i><code>rulerStraight</code></div>
+<div><i pgs="icon['icon-save']" aria-hidden="true"></i><i pgs="icon['icon-save','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-save','iconDuotone']" aria-hidden="true"></i><code>save</code></div>
+<div><i pgs="icon['icon-scissors']" aria-hidden="true"></i><i pgs="icon['icon-scissors','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-scissors','iconDuotone']" aria-hidden="true"></i><code>scissors</code></div>
+<div><i pgs="icon['icon-send']" aria-hidden="true"></i><i pgs="icon['icon-send','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-send','iconDuotone']" aria-hidden="true"></i><code>send</code></div>
+<div><i pgs="icon['icon-server']" aria-hidden="true"></i><i pgs="icon['icon-server','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-server','iconDuotone']" aria-hidden="true"></i><code>server</code></div>
+<div><i pgs="icon['icon-share']" aria-hidden="true"></i><i pgs="icon['icon-share','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-share','iconDuotone']" aria-hidden="true"></i><code>share</code></div>
+<div><i pgs="icon['icon-shield']" aria-hidden="true"></i><i pgs="icon['icon-shield','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-shield','iconDuotone']" aria-hidden="true"></i><code>shield</code></div>
+<div><i pgs="icon['icon-sidebar']" aria-hidden="true"></i><i pgs="icon['icon-sidebar','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-sidebar','iconDuotone']" aria-hidden="true"></i><code>sidebar</code></div>
+<div><i pgs="icon['icon-signpost']" aria-hidden="true"></i><i pgs="icon['icon-signpost','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-signpost','iconDuotone']" aria-hidden="true"></i><code>signpost</code></div>
+<div><i pgs="icon['icon-skipBack']" aria-hidden="true"></i><i pgs="icon['icon-skipBack','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-skipBack','iconDuotone']" aria-hidden="true"></i><code>skipBack</code></div>
+<div><i pgs="icon['icon-skipForward']" aria-hidden="true"></i><i pgs="icon['icon-skipForward','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-skipForward','iconDuotone']" aria-hidden="true"></i><code>skipForward</code></div>
+<div><i pgs="icon['icon-sliders']" aria-hidden="true"></i><i pgs="icon['icon-sliders','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-sliders','iconDuotone']" aria-hidden="true"></i><code>sliders</code></div>
+<div><i pgs="icon['icon-smile']" aria-hidden="true"></i><i pgs="icon['icon-smile','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-smile','iconDuotone']" aria-hidden="true"></i><code>smile</code></div>
+<div><i pgs="icon['icon-snowflake']" aria-hidden="true"></i><i pgs="icon['icon-snowflake','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-snowflake','iconDuotone']" aria-hidden="true"></i><code>snowflake</code></div>
+<div><i pgs="icon['icon-sort']" aria-hidden="true"></i><i pgs="icon['icon-sort','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-sort','iconDuotone']" aria-hidden="true"></i><code>sort</code></div>
+<div><i pgs="icon['icon-sortDown']" aria-hidden="true"></i><i pgs="icon['icon-sortDown','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-sortDown','iconDuotone']" aria-hidden="true"></i><code>sortDown</code></div>
+<div><i pgs="icon['icon-sortUp']" aria-hidden="true"></i><i pgs="icon['icon-sortUp','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-sortUp','iconDuotone']" aria-hidden="true"></i><code>sortUp</code></div>
+<div><i pgs="icon['icon-sparkle']" aria-hidden="true"></i><i pgs="icon['icon-sparkle','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-sparkle','iconDuotone']" aria-hidden="true"></i><code>sparkle</code></div>
+<div><i pgs="icon['icon-squareMinus']" aria-hidden="true"></i><i pgs="icon['icon-squareMinus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-squareMinus','iconDuotone']" aria-hidden="true"></i><code>squareMinus</code></div>
+<div><i pgs="icon['icon-squarePlus']" aria-hidden="true"></i><i pgs="icon['icon-squarePlus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-squarePlus','iconDuotone']" aria-hidden="true"></i><code>squarePlus</code></div>
+<div><i pgs="icon['icon-squareX']" aria-hidden="true"></i><i pgs="icon['icon-squareX','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-squareX','iconDuotone']" aria-hidden="true"></i><code>squareX</code></div>
+<div><i pgs="icon['icon-star']" aria-hidden="true"></i><i pgs="icon['icon-star','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-star','iconDuotone']" aria-hidden="true"></i><code>star</code></div>
+<div><i pgs="icon['icon-steps']" aria-hidden="true"></i><i pgs="icon['icon-steps','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-steps','iconDuotone']" aria-hidden="true"></i><code>steps</code></div>
+<div><i pgs="icon['icon-stop']" aria-hidden="true"></i><i pgs="icon['icon-stop','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-stop','iconDuotone']" aria-hidden="true"></i><code>stop</code></div>
+<div><i pgs="icon['icon-stopwatch']" aria-hidden="true"></i><i pgs="icon['icon-stopwatch','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-stopwatch','iconDuotone']" aria-hidden="true"></i><code>stopwatch</code></div>
+<div><i pgs="icon['icon-store']" aria-hidden="true"></i><i pgs="icon['icon-store','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-store','iconDuotone']" aria-hidden="true"></i><code>store</code></div>
+<div><i pgs="icon['icon-summary']" aria-hidden="true"></i><i pgs="icon['icon-summary','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-summary','iconDuotone']" aria-hidden="true"></i><code>summary</code></div>
+<div><i pgs="icon['icon-sun']" aria-hidden="true"></i><i pgs="icon['icon-sun','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-sun','iconDuotone']" aria-hidden="true"></i><code>sun</code></div>
+<div><i pgs="icon['icon-swap']" aria-hidden="true"></i><i pgs="icon['icon-swap','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-swap','iconDuotone']" aria-hidden="true"></i><code>swap</code></div>
+<div><i pgs="icon['icon-table']" aria-hidden="true"></i><i pgs="icon['icon-table','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-table','iconDuotone']" aria-hidden="true"></i><code>table</code></div>
+<div><i pgs="icon['icon-tablet']" aria-hidden="true"></i><i pgs="icon['icon-tablet','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-tablet','iconDuotone']" aria-hidden="true"></i><code>tablet</code></div>
+<div><i pgs="icon['icon-tabSteps']" aria-hidden="true"></i><i pgs="icon['icon-tabSteps','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-tabSteps','iconDuotone']" aria-hidden="true"></i><code>tabSteps</code></div>
+<div><i pgs="icon['icon-tag']" aria-hidden="true"></i><i pgs="icon['icon-tag','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-tag','iconDuotone']" aria-hidden="true"></i><code>tag</code></div>
+<div><i pgs="icon['icon-terminal']" aria-hidden="true"></i><i pgs="icon['icon-terminal','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-terminal','iconDuotone']" aria-hidden="true"></i><code>terminal</code></div>
+<div><i pgs="icon['icon-thermometer']" aria-hidden="true"></i><i pgs="icon['icon-thermometer','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-thermometer','iconDuotone']" aria-hidden="true"></i><code>thermometer</code></div>
+<div><i pgs="icon['icon-ticket']" aria-hidden="true"></i><i pgs="icon['icon-ticket','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-ticket','iconDuotone']" aria-hidden="true"></i><code>ticket</code></div>
+<div><i pgs="icon['icon-toast']" aria-hidden="true"></i><i pgs="icon['icon-toast','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-toast','iconDuotone']" aria-hidden="true"></i><code>toast</code></div>
+<div><i pgs="icon['icon-toggleOff']" aria-hidden="true"></i><i pgs="icon['icon-toggleOff','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-toggleOff','iconDuotone']" aria-hidden="true"></i><code>toggleOff</code></div>
+<div><i pgs="icon['icon-toggleOn']" aria-hidden="true"></i><i pgs="icon['icon-toggleOn','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-toggleOn','iconDuotone']" aria-hidden="true"></i><code>toggleOn</code></div>
+<div><i pgs="icon['icon-trash']" aria-hidden="true"></i><i pgs="icon['icon-trash','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-trash','iconDuotone']" aria-hidden="true"></i><code>trash</code></div>
+<div><i pgs="icon['icon-tree']" aria-hidden="true"></i><i pgs="icon['icon-tree','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-tree','iconDuotone']" aria-hidden="true"></i><code>tree</code></div>
+<div><i pgs="icon['icon-triangleExclamation']" aria-hidden="true"></i><i pgs="icon['icon-triangleExclamation','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-triangleExclamation','iconDuotone']" aria-hidden="true"></i><code>triangleExclamation</code></div>
+<div><i pgs="icon['icon-trophy']" aria-hidden="true"></i><i pgs="icon['icon-trophy','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-trophy','iconDuotone']" aria-hidden="true"></i><code>trophy</code></div>
+<div><i pgs="icon['icon-truck']" aria-hidden="true"></i><i pgs="icon['icon-truck','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-truck','iconDuotone']" aria-hidden="true"></i><code>truck</code></div>
+<div><i pgs="icon['icon-tv']" aria-hidden="true"></i><i pgs="icon['icon-tv','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-tv','iconDuotone']" aria-hidden="true"></i><code>tv</code></div>
+<div><i pgs="icon['icon-typography']" aria-hidden="true"></i><i pgs="icon['icon-typography','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-typography','iconDuotone']" aria-hidden="true"></i><code>typography</code></div>
+<div><i pgs="icon['icon-umbrella']" aria-hidden="true"></i><i pgs="icon['icon-umbrella','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-umbrella','iconDuotone']" aria-hidden="true"></i><code>umbrella</code></div>
+<div><i pgs="icon['icon-undo']" aria-hidden="true"></i><i pgs="icon['icon-undo','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-undo','iconDuotone']" aria-hidden="true"></i><code>undo</code></div>
+<div><i pgs="icon['icon-unlock']" aria-hidden="true"></i><i pgs="icon['icon-unlock','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-unlock','iconDuotone']" aria-hidden="true"></i><code>unlock</code></div>
+<div><i pgs="icon['icon-upload']" aria-hidden="true"></i><i pgs="icon['icon-upload','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-upload','iconDuotone']" aria-hidden="true"></i><code>upload</code></div>
+<div><i pgs="icon['icon-user']" aria-hidden="true"></i><i pgs="icon['icon-user','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-user','iconDuotone']" aria-hidden="true"></i><code>user</code></div>
+<div><i pgs="icon['icon-userCheck']" aria-hidden="true"></i><i pgs="icon['icon-userCheck','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-userCheck','iconDuotone']" aria-hidden="true"></i><code>userCheck</code></div>
+<div><i pgs="icon['icon-userGear']" aria-hidden="true"></i><i pgs="icon['icon-userGear','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-userGear','iconDuotone']" aria-hidden="true"></i><code>userGear</code></div>
+<div><i pgs="icon['icon-userMinus']" aria-hidden="true"></i><i pgs="icon['icon-userMinus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-userMinus','iconDuotone']" aria-hidden="true"></i><code>userMinus</code></div>
+<div><i pgs="icon['icon-userPlus']" aria-hidden="true"></i><i pgs="icon['icon-userPlus','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-userPlus','iconDuotone']" aria-hidden="true"></i><code>userPlus</code></div>
+<div><i pgs="icon['icon-users']" aria-hidden="true"></i><i pgs="icon['icon-users','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-users','iconDuotone']" aria-hidden="true"></i><code>users</code></div>
+<div><i pgs="icon['icon-userXmark']" aria-hidden="true"></i><i pgs="icon['icon-userXmark','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-userXmark','iconDuotone']" aria-hidden="true"></i><code>userXmark</code></div>
+<div><i pgs="icon['icon-vector']" aria-hidden="true"></i><i pgs="icon['icon-vector','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-vector','iconDuotone']" aria-hidden="true"></i><code>vector</code></div>
+<div><i pgs="icon['icon-video']" aria-hidden="true"></i><i pgs="icon['icon-video','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-video','iconDuotone']" aria-hidden="true"></i><code>video</code></div>
+<div><i pgs="icon['icon-volume']" aria-hidden="true"></i><i pgs="icon['icon-volume','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-volume','iconDuotone']" aria-hidden="true"></i><code>volume</code></div>
+<div><i pgs="icon['icon-volumeHigh']" aria-hidden="true"></i><i pgs="icon['icon-volumeHigh','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-volumeHigh','iconDuotone']" aria-hidden="true"></i><code>volumeHigh</code></div>
+<div><i pgs="icon['icon-volumeLow']" aria-hidden="true"></i><i pgs="icon['icon-volumeLow','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-volumeLow','iconDuotone']" aria-hidden="true"></i><code>volumeLow</code></div>
+<div><i pgs="icon['icon-volumeMute']" aria-hidden="true"></i><i pgs="icon['icon-volumeMute','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-volumeMute','iconDuotone']" aria-hidden="true"></i><code>volumeMute</code></div>
+<div><i pgs="icon['icon-wallet']" aria-hidden="true"></i><i pgs="icon['icon-wallet','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-wallet','iconDuotone']" aria-hidden="true"></i><code>wallet</code></div>
+<div><i pgs="icon['icon-watch']" aria-hidden="true"></i><i pgs="icon['icon-watch','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-watch','iconDuotone']" aria-hidden="true"></i><code>watch</code></div>
+<div><i pgs="icon['icon-wifi']" aria-hidden="true"></i><i pgs="icon['icon-wifi','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-wifi','iconDuotone']" aria-hidden="true"></i><code>wifi</code></div>
+<div><i pgs="icon['icon-wifiSlash']" aria-hidden="true"></i><i pgs="icon['icon-wifiSlash','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-wifiSlash','iconDuotone']" aria-hidden="true"></i><code>wifiSlash</code></div>
+<div><i pgs="icon['icon-windowTab']" aria-hidden="true"></i><i pgs="icon['icon-windowTab','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-windowTab','iconDuotone']" aria-hidden="true"></i><code>windowTab</code></div>
+<div><i pgs="icon['icon-windowTabs']" aria-hidden="true"></i><i pgs="icon['icon-windowTabs','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-windowTabs','iconDuotone']" aria-hidden="true"></i><code>windowTabs</code></div>
+<div><i pgs="icon['icon-zoomIn']" aria-hidden="true"></i><i pgs="icon['icon-zoomIn','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-zoomIn','iconDuotone']" aria-hidden="true"></i><code>zoomIn</code></div>
+<div><i pgs="icon['icon-zoomOut']" aria-hidden="true"></i><i pgs="icon['icon-zoomOut','iconOutline']" aria-hidden="true"></i><i pgs="icon['icon-zoomOut','iconDuotone']" aria-hidden="true"></i><code>zoomOut</code></div>
+</section>
+</main>
+<script>
+const controls = document.querySelector('form');
+const grid = document.querySelector('section');
+function updatePreview() {
+  for (const [id, property] of Object.entries({
+    primary: '--icon-color',
+    secondary: '--icon-duotone-color',
+    opacity: '--icon-duotone-opacity'
+  })) {
+    const value = document.getElementById(id).value + (id === 'opacity' ? '%' : '');
+    grid.style.setProperty(property, value);
+    controls.querySelector('output[for="' + id + '"]').value = value;
+  }
+}
+controls.addEventListener('input', updatePreview);
+controls.addEventListener('reset', () => requestAnimationFrame(updatePreview));
+updatePreview();
+</script>
+</html>

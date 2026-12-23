@@ -1,0 +1,19 @@
+{
+  "unicodeRange": "U+20,U+E02E,U+E031,U+E035,U+E036,U+E037,U+E03E,U+E043,U+E07B,U+E07C,U+E099,U+E0A3,U+E0DA,U+E0E0,U+E0EE",
+  "glyphs": {
+    "check": "e02e",
+    "chevronDown": "e031",
+    "circle": "e035",
+    "circleCheck": "e036",
+    "circleInfo": "e037",
+    "circleXmark": "e03e",
+    "close": "e043",
+    "hamburger": "e07b",
+    "hamburgerTwo": "e07c",
+    "magnifyingGlass": "e099",
+    "moon": "e0a3",
+    "star": "e0da",
+    "sun": "e0e0",
+    "triangleExclamation": "e0ee"
+  }
+}

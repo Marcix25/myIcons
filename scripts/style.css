@@ -1,0 +1,38 @@
+TINT { display: inline-grid; place-items: center; isolation: isolate; }
+TINT::before, TINT::after { grid-area: 1 / 1; }
+ICONS::before, TINT::after {
+  content: var(--mi-char);
+  display: inline-block;
+  vertical-align: -.125em;
+  font-size: var(--icon-size, 1em);
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  overflow: hidden;
+  -webkit-mask: none;
+  mask: none;
+  background-color: transparent;
+  color: var(--icon-color, inherit);
+  font-family: myIcons;
+  font-style: normal;
+  font-weight: var(--icon-weight, 500);
+  font-variation-settings: "FILL" var(--icon-fill, 0), "TONE" 0;
+  font-synthesis: none;
+  letter-spacing: normal;
+  text-indent: 0;
+  text-shadow: none;
+  text-transform: none;
+}
+ICONS[pgs*="'iconSolid'"]::before {
+  font-variation-settings: "FILL" 1, "TONE" 0;
+}
+/* Both layers use the same code point. */
+TINT::before {
+  font-variation-settings: "FILL" 1, "TONE" 0;
+  color: var(--icon-duotone-color, var(--icon-color, inherit));
+  opacity: var(--icon-duotone-opacity, .32);
+}
+TINT::after {
+  z-index: 1;
+  font-variation-settings: "FILL" 0, "TONE" 0;
+}

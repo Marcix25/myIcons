@@ -1,15 +1,45 @@
 # Icone di myIcons
 
-Elenco di tutte le icone del pacchetto: **282 icone** (1 anche in versione duo).
+[Anteprima interattiva](preview.html) · [SVG pieni](solid/) · [SVG outline](svg/)
 
-Si scrivono con l'opzione dell'icona di mypgs:
+Le 14 icone segnate **core** sono già dentro mypgs. Per tutte le altre carica `dist/icons.min.css` dopo il CSS di mypgs: aggiunge il resto del font (stesso nome, `unicode-range` diverso) e dice quale carattere disegna ogni opzione. Le regole di disegno (dimensione, colore, peso, outline, duotone) sono in mypgs.
 
 ```html
-<i pgs="icon['icon-star']"></i>
+<link rel="stylesheet" href="node_modules/mypgs/dist/css/index.min.css">
+<link rel="stylesheet" href="node_modules/@marcix/myicons/dist/icons.min.css">
+
+<i pgs="icon['icon-star']" aria-hidden="true"></i>
+<i pgs="icon['icon-star','iconSolid']" aria-hidden="true"></i>
+<i pgs="icon['icon-star','iconDuotone']" aria-hidden="true"></i>
 ```
 
-- **core**: è già dentro mypgs (la usano i suoi componenti), funziona anche senza caricare myIcons.
-- **duo**: esiste anche a due livelli, `icon['icon-nome' 'iconDuo']`.
+Le tre varianti usano lo stesso carattere. Per `'iconDuotone'` il CSS sovrappone il riempimento (`::before`, FILL 1) e il contorno (`::after`, FILL 0). Le variabili si possono impostare sull’icona, su un contenitore o su `:root`.
+
+```css
+[pgs*="'iconDuotone'"] {
+  --icon-color: #182962;
+  --icon-duotone-color: #ff9800;
+  --icon-duotone-opacity: .75;
+}
+```
+
+Il secondo colore predefinito segue il contorno. L’opacità del riempimento accetta valori da 0 a 1 o percentuali e parte da 0.32. Il contorno mantiene la propria opacità. L’asse nativo TONE del font rimane disponibile per la resa monocromatica fissa.
+
+Lo spessore è uguale per tutte le icone e non segue il testo: `--icon-weight`, da 100 a 900 sull’asse `wght`, 500 di base in mypgs (400 è il tratto di 2px di Lucide). Per le icone senza opzioni puoi anche impostare `--icon-fill: 0` (outline, il predefinito) oppure `1` (pieno, come `iconSolid`). Il cambio di disegno avviene a 0.5. Il duotone ha precedenza su outline. Su segni aperti l’effetto è più sottile.
+
+```css
+[pgs*="'icon-star'"] {
+  font-size: 32px;
+  --icon-weight: 650;
+  color: #182962;
+}
+```
+
+Sono disponibili anche `--icon-size` e `--icon-color`. Per pulsanti con la sola icona assegna un nome accessibile al pulsante, ad esempio `aria-label="Preferiti"`. Se il sito usa una Content Security Policy, il font incorporato richiede `data:` in `font-src`.
+
+La cartella `svg/` contiene i disegni di partenza. Ogni build rigenera `solid/` a partire da questi SVG. Le regole di `scripts/solid.py` riempiono le sagome, ritagliano i dettagli interni e ispessiscono i tratti aperti. Per modificare un’icona intervieni sull’originale o sulla sua regola, perché la build sovrascrive i file in `solid/`.
+
+Per rigenerare gli SVG pieni, la tavola `myIcons-solid.svg`, il CSS e l’anteprima, installa le dipendenze in un ambiente Python con `python3 -m pip install -r scripts/requirements.txt` ed esegui `npm run build` (`scripts/build.py`, poi `scripts/package_icons.py`, che divide il font in `dist/`). Dopo, in mypgs, `npm run icons:sync`.
 
 Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -100,20 +130,6 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | cloudRain | `icon['icon-cloudRain']` |  |
 | cloudUpload | `icon['icon-cloudUpload']` |  |
 | code | `icon['icon-code']` |  |
-| codeCss | `icon['icon-codeCss']` |  |
-| codeGo | `icon['icon-codeGo']` |  |
-| codeHtml | `icon['icon-codeHtml']` |  |
-| codeJs | `icon['icon-codeJs']` |  |
-| codeJson | `icon['icon-codeJson']` |  |
-| codeJsx | `icon['icon-codeJsx']` |  |
-| codeMd | `icon['icon-codeMd']` |  |
-| codePhp | `icon['icon-codePhp']` |  |
-| codePy | `icon['icon-codePy']` |  |
-| codeSass | `icon['icon-codeSass']` |  |
-| codeScss | `icon['icon-codeScss']` |  |
-| codeSql | `icon['icon-codeSql']` |  |
-| codeSvg | `icon['icon-codeSvg']` |  |
-| codeTs | `icon['icon-codeTs']` |  |
 | columns | `icon['icon-columns']` |  |
 | compass | `icon['icon-compass']` |  |
 | compress | `icon['icon-compress']` |  |
@@ -190,7 +206,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | Icona | Codice | Note |
 | --- | --- | --- |
 | hamburger | `icon['icon-hamburger']` | core |
-| hamburgerTwo | `icon['icon-hamburgerTwo']` | core, duo |
+| hamburgerTwo | `icon['icon-hamburgerTwo']` | core |
 | hashtag | `icon['icon-hashtag']` |  |
 | header | `icon['icon-header']` |  |
 | headphones | `icon['icon-headphones']` |  |
