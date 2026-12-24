@@ -1,6 +1,6 @@
 # myIcons
 
-The icon pack for [mypgs](../myPgs): 268 glyphs in one variable font, drawn from [Lucide](https://lucide.dev) (see `LICENSE-ICONS.txt`). Every glyph comes as an outline (the default), solid (`iconSolid`) and duotone, with one stroke for every icon, `--icon-weight` (500 in mypgs; 400 is the 2px stroke of Lucide; 100 to 900).
+The icon pack for [mypgs](../myPgs): 377 glyphs in one variable font, drawn from [Lucide](https://lucide.dev) (see `LICENSE-ICONS.txt`). Every glyph comes as an outline (the default), solid (`iconSolid`) and duotone, with one stroke for every icon, `--icon-weight` (500 in mypgs; 400 is the 2px stroke of Lucide; 100 to 900).
 
 mypgs embeds the 14 glyphs its components draw by themselves (the core ones, marked in `ICONS.md`). This pack adds every other glyph.
 

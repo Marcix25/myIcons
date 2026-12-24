@@ -47,41 +47,61 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 
 | Icona | Codice | Note |
 | --- | --- | --- |
+| addressBook | `icon['icon-addressBook']` |  |
+| addressCard | `icon['icon-addressCard']` |  |
 | alignCenter | `icon['icon-alignCenter']` |  |
 | alignLeft | `icon['icon-alignLeft']` |  |
 | alignRight | `icon['icon-alignRight']` |  |
 | anchor | `icon['icon-anchor']` |  |
 | archive | `icon['icon-archive']` |  |
+| armchair | `icon['icon-armchair']` |  |
 | arrowDown | `icon['icon-arrowDown']` |  |
 | arrowLeft | `icon['icon-arrowLeft']` |  |
 | arrowRight | `icon['icon-arrowRight']` |  |
 | arrowUp | `icon['icon-arrowUp']` |  |
+| arrowUpRight | `icon['icon-arrowUpRight']` |  |
 | at | `icon['icon-at']` |  |
 
 ## B
 
 | Icona | Codice | Note |
 | --- | --- | --- |
+| baby | `icon['icon-baby']` |  |
+| babyCarriage | `icon['icon-babyCarriage']` |  |
 | backspace | `icon['icon-backspace']` |  |
+| badgeCheck | `icon['icon-badgeCheck']` |  |
 | bag | `icon['icon-bag']` |  |
 | ban | `icon['icon-ban']` |  |
+| basketShopping | `icon['icon-basketShopping']` |  |
 | battery | `icon['icon-battery']` |  |
 | batteryCharging | `icon['icon-batteryCharging']` |  |
 | batteryFull | `icon['icon-batteryFull']` |  |
 | batteryHalf | `icon['icon-batteryHalf']` |  |
 | bell | `icon['icon-bell']` |  |
+| bellConcierge | `icon['icon-bellConcierge']` |  |
 | bellSlash | `icon['icon-bellSlash']` |  |
+| bicycle | `icon['icon-bicycle']` |  |
 | bluetooth | `icon['icon-bluetooth']` |  |
 | bolt | `icon['icon-bolt']` |  |
+| bone | `icon['icon-bone']` |  |
 | book | `icon['icon-book']` |  |
 | bookmark | `icon['icon-bookmark']` |  |
 | bookOpen | `icon['icon-bookOpen']` |  |
+| bowArrow | `icon['icon-bowArrow']` |  |
+| box | `icon['icon-box']` |  |
+| boxesStacked | `icon['icon-boxesStacked']` |  |
+| boxMagnifyingGlass | `icon['icon-boxMagnifyingGlass']` |  |
+| boxOpen | `icon['icon-boxOpen']` |  |
 | braces | `icon['icon-braces']` |  |
 | breadcrumb | `icon['icon-breadcrumb']` |  |
 | briefcase | `icon['icon-briefcase']` |  |
+| broom | `icon['icon-broom']` |  |
 | browser | `icon['icon-browser']` |  |
 | bug | `icon['icon-bug']` |  |
 | building | `icon['icon-building']` |  |
+| buildingColumns | `icon['icon-buildingColumns']` |  |
+| buildings | `icon['icon-buildings']` |  |
+| burger | `icon['icon-burger']` |  |
 | bus | `icon['icon-bus']` |  |
 
 ## C
@@ -91,9 +111,11 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | calculator | `icon['icon-calculator']` |  |
 | calendar | `icon['icon-calendar']` |  |
 | calendarCheck | `icon['icon-calendarCheck']` |  |
+| calendarDay | `icon['icon-calendarDay']` |  |
 | calendarPlus | `icon['icon-calendarPlus']` |  |
 | calendarXmark | `icon['icon-calendarXmark']` |  |
 | camera | `icon['icon-camera']` |  |
+| cameraCctv | `icon['icon-cameraCctv']` |  |
 | canvasEdit | `icon['icon-canvasEdit']` |  |
 | car | `icon['icon-car']` |  |
 | caretDown | `icon['icon-caretDown']` |  |
@@ -102,10 +124,13 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | caretUp | `icon['icon-caretUp']` |  |
 | cart | `icon['icon-cart']` |  |
 | chartBar | `icon['icon-chartBar']` |  |
+| chartLine | `icon['icon-chartLine']` |  |
+| chartPie | `icon['icon-chartPie']` |  |
 | chatBubble | `icon['icon-chatBubble']` |  |
 | check | `icon['icon-check']` | core |
 | checkbox | `icon['icon-checkbox']` |  |
 | checkDouble | `icon['icon-checkDouble']` |  |
+| cherries | `icon['icon-cherries']` |  |
 | chevronDown | `icon['icon-chevronDown']` | core |
 | chevronLeft | `icon['icon-chevronLeft']` |  |
 | chevronRight | `icon['icon-chevronRight']` |  |
@@ -114,6 +139,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | circleCheck | `icon['icon-circleCheck']` | core |
 | circleInfo | `icon['icon-circleInfo']` | core |
 | circleMinus | `icon['icon-circleMinus']` |  |
+| circleNodes | `icon['icon-circleNodes']` |  |
 | circlePause | `icon['icon-circlePause']` |  |
 | circlePlay | `icon['icon-circlePlay']` |  |
 | circlePlus | `icon['icon-circlePlus']` |  |
@@ -128,13 +154,19 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | cloud | `icon['icon-cloud']` |  |
 | cloudDownload | `icon['icon-cloudDownload']` |  |
 | cloudRain | `icon['icon-cloudRain']` |  |
+| cloudSlash | `icon['icon-cloudSlash']` |  |
 | cloudUpload | `icon['icon-cloudUpload']` |  |
 | code | `icon['icon-code']` |  |
+| coins | `icon['icon-coins']` |  |
 | columns | `icon['icon-columns']` |  |
+| commentDots | `icon['icon-commentDots']` |  |
+| comments | `icon['icon-comments']` |  |
 | compass | `icon['icon-compass']` |  |
 | compress | `icon['icon-compress']` |  |
 | cookie | `icon['icon-cookie']` |  |
 | copy | `icon['icon-copy']` |  |
+| copyright | `icon['icon-copyright']` |  |
+| couch | `icon['icon-couch']` |  |
 | cpu | `icon['icon-cpu']` |  |
 | creditCard | `icon['icon-creditCard']` |  |
 | crown | `icon['icon-crown']` |  |
@@ -148,6 +180,8 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | database | `icon['icon-database']` |  |
 | diamond | `icon['icon-diamond']` |  |
 | dice | `icon['icon-dice']` |  |
+| dolly | `icon['icon-dolly']` |  |
+| doorClosed | `icon['icon-doorClosed']` |  |
 | download | `icon['icon-download']` |  |
 | droplet | `icon['icon-droplet']` |  |
 | dumbbell | `icon['icon-dumbbell']` |  |
@@ -156,10 +190,13 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 
 | Icona | Codice | Note |
 | --- | --- | --- |
+| earth | `icon['icon-earth']` |  |
 | ellipsis | `icon['icon-ellipsis']` |  |
 | ellipsisVertical | `icon['icon-ellipsisVertical']` |  |
 | envelope | `icon['icon-envelope']` |  |
+| envelopeOpen | `icon['icon-envelopeOpen']` |  |
 | eraser | `icon['icon-eraser']` |  |
+| exclamation | `icon['icon-exclamation']` |  |
 | expand | `icon['icon-expand']` |  |
 | externalLink | `icon['icon-externalLink']` |  |
 | eye | `icon['icon-eye']` |  |
@@ -169,21 +206,30 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 
 | Icona | Codice | Note |
 | --- | --- | --- |
+| facebook | `icon['icon-facebook']` |  |
 | fastForward | `icon['icon-fastForward']` |  |
 | file | `icon['icon-file']` |  |
+| fileCertificate | `icon['icon-fileCertificate']` |  |
 | fileCheck | `icon['icon-fileCheck']` |  |
+| fileDown | `icon['icon-fileDown']` |  |
 | filePlus | `icon['icon-filePlus']` |  |
+| fileSignature | `icon['icon-fileSignature']` |  |
 | fileText | `icon['icon-fileText']` |  |
+| fileXmark | `icon['icon-fileXmark']` |  |
 | film | `icon['icon-film']` |  |
 | filter | `icon['icon-filter']` |  |
 | filterLines | `icon['icon-filterLines']` |  |
 | firstAid | `icon['icon-firstAid']` |  |
 | flag | `icon['icon-flag']` |  |
+| flask | `icon['icon-flask']` |  |
+| flaskVial | `icon['icon-flaskVial']` |  |
 | flower | `icon['icon-flower']` |  |
 | folder | `icon['icon-folder']` |  |
 | folderOpen | `icon['icon-folderOpen']` |  |
 | folderPlus | `icon['icon-folderPlus']` |  |
+| football | `icon['icon-football']` |  |
 | footer | `icon['icon-footer']` |  |
+| forklift | `icon['icon-forklift']` |  |
 | formEdit | `icon['icon-formEdit']` |  |
 
 ## G
@@ -191,6 +237,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | Icona | Codice | Note |
 | --- | --- | --- |
 | gamepad | `icon['icon-gamepad']` |  |
+| gavel | `icon['icon-gavel']` |  |
 | gear | `icon['icon-gear']` |  |
 | gift | `icon['icon-gift']` |  |
 | gitBranch | `icon['icon-gitBranch']` |  |
@@ -198,6 +245,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | gitMerge | `icon['icon-gitMerge']` |  |
 | gitPullRequest | `icon['icon-gitPullRequest']` |  |
 | globe | `icon['icon-globe']` |  |
+| graduationCap | `icon['icon-graduationCap']` |  |
 | grid | `icon['icon-grid']` |  |
 | gridLayout | `icon['icon-gridLayout']` |  |
 
@@ -207,23 +255,42 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | --- | --- | --- |
 | hamburger | `icon['icon-hamburger']` | core |
 | hamburgerTwo | `icon['icon-hamburgerTwo']` | core |
+| hammer | `icon['icon-hammer']` |  |
+| handHoldingBox | `icon['icon-handHoldingBox']` |  |
+| handHoldingDollar | `icon['icon-handHoldingDollar']` |  |
+| handHoldingHand | `icon['icon-handHoldingHand']` |  |
+| handHoldingHeart | `icon['icon-handHoldingHeart']` |  |
+| handHoldingMedical | `icon['icon-handHoldingMedical']` |  |
+| handHoldingSeedling | `icon['icon-handHoldingSeedling']` |  |
+| handHoldingStar | `icon['icon-handHoldingStar']` |  |
+| handshake | `icon['icon-handshake']` |  |
+| handshakeHeart | `icon['icon-handshakeHeart']` |  |
 | hashtag | `icon['icon-hashtag']` |  |
 | header | `icon['icon-header']` |  |
 | headphones | `icon['icon-headphones']` |  |
+| headset | `icon['icon-headset']` |  |
 | heart | `icon['icon-heart']` |  |
+| heartXmark | `icon['icon-heartXmark']` |  |
 | history | `icon['icon-history']` |  |
 | home | `icon['icon-home']` |  |
+| hospital | `icon['icon-hospital']` |  |
 | hourglass | `icon['icon-hourglass']` |  |
+| houseCrack | `icon['icon-houseCrack']` |  |
+| houseUser | `icon['icon-houseUser']` |  |
 
 ## I
 
 | Icona | Codice | Note |
 | --- | --- | --- |
 | icons | `icon['icon-icons']` |  |
+| idBadge | `icon['icon-idBadge']` |  |
 | idCard | `icon['icon-idCard']` |  |
 | image | `icon['icon-image']` |  |
+| imagePlus | `icon['icon-imagePlus']` |  |
 | images | `icon['icon-images']` |  |
 | inbox | `icon['icon-inbox']` |  |
+| info | `icon['icon-info']` |  |
+| instagram | `icon['icon-instagram']` |  |
 
 ## K
 
@@ -236,19 +303,23 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 
 | Icona | Codice | Note |
 | --- | --- | --- |
+| lamp | `icon['icon-lamp']` |  |
 | language | `icon['icon-language']` |  |
 | laptop | `icon['icon-laptop']` |  |
 | layers | `icon['icon-layers']` |  |
 | layout | `icon['icon-layout']` |  |
 | leaf | `icon['icon-leaf']` |  |
 | lightbulb | `icon['icon-lightbulb']` |  |
+| lightbulbSlash | `icon['icon-lightbulbSlash']` |  |
 | link | `icon['icon-link']` |  |
+| linkedin | `icon['icon-linkedin']` |  |
 | linkSlash | `icon['icon-linkSlash']` |  |
 | list | `icon['icon-list']` |  |
 | locationCrosshairs | `icon['icon-locationCrosshairs']` |  |
 | lock | `icon['icon-lock']` |  |
 | login | `icon['icon-login']` |  |
 | logout | `icon['icon-logout']` |  |
+| luggage | `icon['icon-luggage']` |  |
 
 ## M
 
@@ -258,14 +329,19 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | magnifyingGlass | `icon['icon-magnifyingGlass']` | core |
 | map | `icon['icon-map']` |  |
 | mapPin | `icon['icon-mapPin']` |  |
+| mapPinned | `icon['icon-mapPinned']` |  |
+| masksTheater | `icon['icon-masksTheater']` |  |
 | medal | `icon['icon-medal']` |  |
+| messageQuestion | `icon['icon-messageQuestion']` |  |
 | microphone | `icon['icon-microphone']` |  |
 | microphoneSlash | `icon['icon-microphoneSlash']` |  |
 | minus | `icon['icon-minus']` |  |
 | mobile | `icon['icon-mobile']` |  |
 | modal | `icon['icon-modal']` |  |
+| moneyBill | `icon['icon-moneyBill']` |  |
 | monitor | `icon['icon-monitor']` |  |
 | moon | `icon['icon-moon']` | core |
+| motorcycle | `icon['icon-motorcycle']` |  |
 | mountain | `icon['icon-mountain']` |  |
 | mouse | `icon['icon-mouse']` |  |
 | move | `icon['icon-move']` |  |
@@ -282,14 +358,23 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 
 | Icona | Codice | Note |
 | --- | --- | --- |
+| paintbrush | `icon['icon-paintbrush']` |  |
 | palette | `icon['icon-palette']` |  |
 | paperclip | `icon['icon-paperclip']` |  |
 | pause | `icon['icon-pause']` |  |
 | paw | `icon['icon-paw']` |  |
 | pencil | `icon['icon-pencil']` |  |
+| penRuler | `icon['icon-penRuler']` |  |
+| people | `icon['icon-people']` |  |
+| peopleArrows | `icon['icon-peopleArrows']` |  |
+| peopleGroup | `icon['icon-peopleGroup']` |  |
+| peopleRoof | `icon['icon-peopleRoof']` |  |
 | percent | `icon['icon-percent']` |  |
+| person | `icon['icon-person']` |  |
+| personCane | `icon['icon-personCane']` |  |
 | phone | `icon['icon-phone']` |  |
 | phoneCall | `icon['icon-phoneCall']` |  |
+| piggyBank | `icon['icon-piggyBank']` |  |
 | pill | `icon['icon-pill']` |  |
 | pin | `icon['icon-pin']` |  |
 | pizza | `icon['icon-pizza']` |  |
@@ -297,7 +382,10 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | plug | `icon['icon-plug']` |  |
 | plus | `icon['icon-plus']` |  |
 | power | `icon['icon-power']` |  |
+| prescriptionBottle | `icon['icon-prescriptionBottle']` |  |
+| presentation | `icon['icon-presentation']` |  |
 | print | `icon['icon-print']` |  |
+| pumpMedical | `icon['icon-pumpMedical']` |  |
 | puzzle | `icon['icon-puzzle']` |  |
 
 ## Q
@@ -312,6 +400,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | --- | --- | --- |
 | radio | `icon['icon-radio']` |  |
 | receipt | `icon['icon-receipt']` |  |
+| recycle | `icon['icon-recycle']` |  |
 | redo | `icon['icon-redo']` |  |
 | refresh | `icon['icon-refresh']` |  |
 | reply | `icon['icon-reply']` |  |
@@ -325,23 +414,32 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 
 | Icona | Codice | Note |
 | --- | --- | --- |
+| satelliteDish | `icon['icon-satelliteDish']` |  |
 | save | `icon['icon-save']` |  |
+| school | `icon['icon-school']` |  |
 | scissors | `icon['icon-scissors']` |  |
+| screwdriver | `icon['icon-screwdriver']` |  |
+| seedling | `icon['icon-seedling']` |  |
 | send | `icon['icon-send']` |  |
 | server | `icon['icon-server']` |  |
 | share | `icon['icon-share']` |  |
 | shield | `icon['icon-shield']` |  |
+| shoePrints | `icon['icon-shoePrints']` |  |
 | sidebar | `icon['icon-sidebar']` |  |
 | signpost | `icon['icon-signpost']` |  |
+| sitemap | `icon['icon-sitemap']` |  |
 | skipBack | `icon['icon-skipBack']` |  |
 | skipForward | `icon['icon-skipForward']` |  |
 | sliders | `icon['icon-sliders']` |  |
 | smile | `icon['icon-smile']` |  |
 | snowflake | `icon['icon-snowflake']` |  |
+| solarPanel | `icon['icon-solarPanel']` |  |
 | sort | `icon['icon-sort']` |  |
 | sortDown | `icon['icon-sortDown']` |  |
 | sortUp | `icon['icon-sortUp']` |  |
 | sparkle | `icon['icon-sparkle']` |  |
+| spinner | `icon['icon-spinner']` |  |
+| sprayCan | `icon['icon-sprayCan']` |  |
 | squareMinus | `icon['icon-squareMinus']` |  |
 | squarePlus | `icon['icon-squarePlus']` |  |
 | squareX | `icon['icon-squareX']` |  |
@@ -362,6 +460,8 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | tablet | `icon['icon-tablet']` |  |
 | tabSteps | `icon['icon-tabSteps']` |  |
 | tag | `icon['icon-tag']` |  |
+| tape | `icon['icon-tape']` |  |
+| telescope | `icon['icon-telescope']` |  |
 | terminal | `icon['icon-terminal']` |  |
 | thermometer | `icon['icon-thermometer']` |  |
 | ticket | `icon['icon-ticket']` |  |
@@ -391,6 +491,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | userPlus | `icon['icon-userPlus']` |  |
 | users | `icon['icon-users']` |  |
 | userXmark | `icon['icon-userXmark']` |  |
+| utensils | `icon['icon-utensils']` |  |
 
 ## V
 
@@ -398,6 +499,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | --- | --- | --- |
 | vector | `icon['icon-vector']` |  |
 | video | `icon['icon-video']` |  |
+| volleyball | `icon['icon-volleyball']` |  |
 | volume | `icon['icon-volume']` |  |
 | volumeHigh | `icon['icon-volumeHigh']` |  |
 | volumeLow | `icon['icon-volumeLow']` |  |
@@ -408,11 +510,18 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | Icona | Codice | Note |
 | --- | --- | --- |
 | wallet | `icon['icon-wallet']` |  |
+| warehouse | `icon['icon-warehouse']` |  |
+| washingMachine | `icon['icon-washingMachine']` |  |
 | watch | `icon['icon-watch']` |  |
+| whatsapp | `icon['icon-whatsapp']` |  |
+| wheat | `icon['icon-wheat']` |  |
+| wheelchair | `icon['icon-wheelchair']` |  |
 | wifi | `icon['icon-wifi']` |  |
 | wifiSlash | `icon['icon-wifiSlash']` |  |
 | windowTab | `icon['icon-windowTab']` |  |
 | windowTabs | `icon['icon-windowTabs']` |  |
+| wineBottle | `icon['icon-wineBottle']` |  |
+| wrench | `icon['icon-wrench']` |  |
 
 ## Z
 

@@ -55,8 +55,8 @@ BODIES = {
           cube dice file fileCheck filePlus fileText film footer globe grid header
           laptop map mobile mouse note pencil pill receipt ruler save sidebar
           smile squareMinus squarePlus squareX tablet ticket toast triangleExclamation
-          windowTab windowTabs""",
-    1: "bookOpen clock envelope inbox magnet table",
+          windowTab windowTabs envelopeOpen fileDown instagram whatsapp""",
+    1: "addressBook bookOpen clock envelope inbox magnet table",
     2: "bag folderPlus",
     4: "gamepad",
     8: "keyboard",
@@ -68,10 +68,12 @@ BODY_INDEX = {n: i for i, names in BODIES.items() for n in names.split()}
 FILLS = {
     (0,): """copy crown gitCommit layers lightbulb lock monitor
              skipBack sun tree unlock volumeHigh volumeLow volumeMute""",
-    (1,): "bell canvasEdit pin skipForward tv",
+    (1,): "bell buildingColumns canvasEdit handHoldingHeart pin presentation skipForward tv",
+    (3,): "bowArrow",
+    (3, 4): "handHoldingSeedling",
     (2,): "key microphone phoneCall plug signpost umbrella",
     (4,): "trophy",
-    (0, 1): "gitMerge gitPullRequest userMinus userPlus userXmark",
+    (0, 1): "seedling gitMerge gitPullRequest userMinus userPlus userXmark",
     (1, 2): "chartBar gitBranch percent userCheck",
     (0, 3): "dumbbell",
     (0, 1, 2): "steps",
@@ -79,20 +81,38 @@ FILLS = {
 }
 FILL_INDICES = {n: ids for ids, names in FILLS.items() for n in names.split()}
 FULL = set("""bolt bookmark chatBubble circle cloud diamond droplet ellipsis
-    ellipsisVertical filter flag folder gridLayout heart icons layout moon mountain
-    pause paw phone play puzzle quote shield sparkle star stop thermometer user
+    ellipsisVertical facebook filter flag folder gridLayout heart icons layout linkedin moon mountain
+    pause paw peopleGroup phone play puzzle quote shield sparkle star stop thermometer user
     volume""".split())
 
 # These symbols are strokes by construction. Expanding the stroke preserves
 # their open spaces instead of closing the ends with an arbitrary straight line.
 LINES = set("""alignCenter alignLeft alignRight anchor arrowDown arrowLeft arrowRight
-    arrowUp at ban bluetooth braces breadcrumb check checkDouble chevronDown
+    arrowUp arrowUpRight at ban bluetooth braces breadcrumb check checkDouble chevronDown
     chevronLeft chevronRight chevronUp close code compress download expand
     externalLink filterLines hamburger hamburgerTwo
-    hashtag history language link linkSlash list login logout
-    minus move paperclip plus power redo refresh reply scissors share sliders
+    handHoldingHand hashtag history info language link linkSlash list login logout
+    minus move paperclip people person plus power redo refresh reply scissors share sliders
     snowflake sort sortDown sortUp summary swap terminal typography undo upload
-    wifi wifiSlash""".split())
+    wheelchair wifi wifiSlash chartLine circleNodes exclamation forklift hammer handshake headset motorcycle
+    personCane recycle spinner wheat""".split())
+
+
+def automatic(p, width=1.7):
+    """The recipe of a glyph without one of its own: its largest shapes are filled, what lies on them is cut out
+    as a mark, and what sticks out of them stays a line."""
+    order = sorted(range(len(p)), key=lambda i: -abs(fill(p[i]).area))
+    body, marks = sk.Path(), []
+    for i in order:
+        shape, line = fill(p[i]), stroke(p[i])
+        inside = abs(sk.op(line, body, sk.PathOp.INTERSECTION).area) / abs(line.area)
+        if body.area and inside > .6:
+            marks.append(stroke(p[i], width))
+        elif abs(shape.area) > 1.35*abs(line.area):
+            body = separate(shape, body, 1) if body.area else shape
+        else:
+            body = union(body, stroke(p[i], 2.4))
+    return cut(body, *marks) if marks else body
 
 
 def compose(name, elements):
@@ -108,7 +128,8 @@ def compose(name, elements):
         return cut(fill(p[i]), lines([j for j in range(len(p)) if j != i], width))
 
     if name in LINES:
-        return lines(range(len(p)), 2.65 if name in ('summary', 'at', 'snowflake', 'paperclip') else 3)
+        return lines(range(len(p)), 2.65 if name in ('summary', 'at', 'snowflake', 'paperclip', 'people', 'wheelchair',
+                                               'forklift', 'handshake', 'motorcycle', 'personCane', 'recycle', 'wheat') else 3)
     if name in FULL or name.startswith('caret'):
         return faces(range(len(p)))
     if name in BODY_INDEX:
@@ -167,14 +188,14 @@ def compose(name, elements):
         if name == 'truck':
             body = cut(body, stroke(path('M14 8v7'), 1.6))
         return separate(faces(wheels, 1), body, 1.1)
-    if name.startswith('calendar'):
+    if name.startswith('calendar') and name != 'calendarDay':
         if name == 'calendarPlus':
             return separate(lines([0, 2], 2.4), cut(union(fill(p[3]), lines([1, 5])),
                                                      stroke(p[4], 1.7)))
         return cut(union(fill(p[2]), lines([0, 1])), lines(range(3, len(p)), 1.85))
     if name == 'cart':
         return silhouette(lines(range(len(p)), 2.25))
-    if name.startswith('cloud'):
+    if name in ('cloudDownload', 'cloudUpload', 'cloudRain'):
         i = {'cloudDownload': 2, 'cloudUpload': 1, 'cloudRain': 0}[name]
         return separate(lines([j for j in range(len(p)) if i != j], 2.3), fill(p[i]))
     if name == 'cpu':
@@ -246,7 +267,23 @@ def compose(name, elements):
         return separate(lines(range(1, 10)), union(fill(shoulders), fill(p[9])), 1.15)
     if name == 'watch':
         return separate(cut(fill(p[3]), stroke(p[0], 1.75)), faces([1, 2]), 1.1)
-    raise ValueError(f'No solid recipe for {name}')
+    if name == 'addressCard':
+        return cut(union(fill(p[4]), lines([0, 2])), stroke(p[1], 1.7), fill(p[3], 1))
+    if name == 'buildings':
+        return cut(separate(fill(p[4]), fill(p[3]), 1.2), lines([0, 1, 2], 1.7))
+    if name == 'doorClosed':
+        return cut(union(fill(p[0]), stroke(p[1])), stroke(p[2], 2.4))
+    if name == 'fileSignature':
+        return separate(fill(p[0]), cut(fill(p[2]), lines([1, 3], 1.7)), 1.1)
+    if name == 'graduationCap':
+        return union(stroke(p[1]), separate(fill(p[0]), fill(p[2]), 1.2))
+    if name == 'idBadge':
+        return cut(fill(p[1]), lines([0, 2, 3], 1.6), fill(p[4], 1))
+    if name == 'mapPinned':
+        return separate(cut(fill(p[0]), fill(p[2], 1)), fill(p[1]), 1.2)
+    if name == 'peopleArrows':
+        return union(faces([1, 2, 4, 5]), lines([0, 3]))
+    return automatic(p)
 
 
 def make_solid(name, elements):
