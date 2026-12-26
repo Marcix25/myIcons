@@ -1,6 +1,6 @@
 {
     "name": "@marcix/myicons",
-    "version": "3.0.0",
+    "version": "4.0.0",
     "description": "MyIcons: the icon pack for mypgs, one variable font (weight 100-900, solid, outline, duotone) drawn from Lucide.",
     "style": "./dist/icons.min.css",
     "publishConfig": {
