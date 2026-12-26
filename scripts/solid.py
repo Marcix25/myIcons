@@ -95,7 +95,7 @@ LINES = set("""alignCenter alignLeft alignRight anchor arrowDown arrowLeft arrow
     minus move paperclip people person plus power redo refresh reply scissors share sliders
     snowflake sort sortDown sortUp summary swap terminal typography undo upload
     wheelchair wifi wifiSlash chartLine circleNodes exclamation forklift hammer handshake headset motorcycle
-    personCane recycle spinner wheat""".split())
+    personCane recycle spinner wheat personRunning route""".split())
 
 
 def automatic(p, width=1.7):
@@ -129,7 +129,7 @@ def compose(name, elements):
 
     if name in LINES:
         return lines(range(len(p)), 2.65 if name in ('summary', 'at', 'snowflake', 'paperclip', 'people', 'wheelchair',
-                                               'forklift', 'handshake', 'motorcycle', 'personCane', 'recycle', 'wheat') else 3)
+                                               'forklift', 'handshake', 'motorcycle', 'personCane', 'recycle', 'wheat', 'personRunning') else 3)
     if name in FULL or name.startswith('caret'):
         return faces(range(len(p)))
     if name in BODY_INDEX:
@@ -188,7 +188,7 @@ def compose(name, elements):
         if name == 'truck':
             body = cut(body, stroke(path('M14 8v7'), 1.6))
         return separate(faces(wheels, 1), body, 1.1)
-    if name.startswith('calendar') and name != 'calendarDay':
+    if name.startswith('calendar') and name not in ('calendarDay', 'calendarClock'):
         if name == 'calendarPlus':
             return separate(lines([0, 2], 2.4), cut(union(fill(p[3]), lines([1, 5])),
                                                      stroke(p[4], 1.7)))
@@ -265,6 +265,13 @@ def compose(name, elements):
     if name == 'userGear':
         shoulders = path(elements[0][0] + 'H13V19Q13 15 10 15Z')
         return separate(lines(range(1, 10)), union(fill(shoulders), fill(p[9])), 1.15)
+    if name == 'school':
+        front = path('M6 21V5L12 2 18 5V21Z')
+        door = path(elements[0][0] + 'V24H14Z')
+        return cut(union(fill(p[3]), fill(front), stroke(p[2])), lines([1, 4], 1.5), fill(p[5], .4), fill(door, 1.25))
+    if name == 'userKey':
+        shoulders = path(elements[2][0] + 'V21Z')
+        return union(fill(shoulders), fill(p[3]), lines([0, 1, 4], 2.25))
     if name == 'watch':
         return separate(cut(fill(p[3]), stroke(p[0], 1.75)), faces([1, 2]), 1.1)
     if name == 'addressCard':
@@ -273,6 +280,8 @@ def compose(name, elements):
         return cut(separate(fill(p[4]), fill(p[3]), 1.2), lines([0, 1, 2], 1.7))
     if name == 'doorClosed':
         return cut(union(fill(p[0]), stroke(p[1])), stroke(p[2], 2.4))
+    if name == 'doorOpen':
+        return union(lines([0, 1, 4]), cut(fill(p[3]), stroke(p[2], 2.4)))
     if name == 'fileSignature':
         return separate(fill(p[0]), cut(fill(p[2]), lines([1, 3], 1.7)), 1.1)
     if name == 'graduationCap':

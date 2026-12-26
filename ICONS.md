@@ -2,7 +2,7 @@
 
 [Anteprima interattiva](preview.html) · [SVG pieni](solid/) · [SVG outline](svg/)
 
-Le 14 icone segnate **core** sono già dentro mypgs. Per tutte le altre carica `dist/icons.min.css` dopo il CSS di mypgs: aggiunge il resto del font (stesso nome, `unicode-range` diverso) e dice quale carattere disegna ogni opzione. Le regole di disegno (dimensione, colore, peso, outline, duotone) sono in mypgs.
+Le 4 icone segnate **core** sono già dentro mypgs. Per tutte le altre carica `dist/icons.min.css` dopo il CSS di mypgs: aggiunge il resto del font (stesso nome, `unicode-range` diverso) e dice quale carattere disegna ogni opzione. Le regole di disegno (dimensione, colore, peso, outline, duotone) sono in mypgs.
 
 ```html
 <link rel="stylesheet" href="node_modules/mypgs/dist/css/index.min.css">
@@ -49,6 +49,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | --- | --- | --- |
 | addressBook | `icon['icon-addressBook']` |  |
 | addressCard | `icon['icon-addressCard']` |  |
+| alarmClock | `icon['icon-alarmClock']` |  |
 | alignCenter | `icon['icon-alignCenter']` |  |
 | alignLeft | `icon['icon-alignLeft']` |  |
 | alignRight | `icon['icon-alignRight']` |  |
@@ -61,6 +62,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | arrowUp | `icon['icon-arrowUp']` |  |
 | arrowUpRight | `icon['icon-arrowUpRight']` |  |
 | at | `icon['icon-at']` |  |
+| award | `icon['icon-award']` |  |
 
 ## B
 
@@ -68,17 +70,21 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | --- | --- | --- |
 | baby | `icon['icon-baby']` |  |
 | babyCarriage | `icon['icon-babyCarriage']` |  |
+| backpack | `icon['icon-backpack']` |  |
 | backspace | `icon['icon-backspace']` |  |
 | badgeCheck | `icon['icon-badgeCheck']` |  |
+| badgeQuestion | `icon['icon-badgeQuestion']` |  |
 | bag | `icon['icon-bag']` |  |
 | ban | `icon['icon-ban']` |  |
 | basketShopping | `icon['icon-basketShopping']` |  |
 | battery | `icon['icon-battery']` |  |
 | batteryCharging | `icon['icon-batteryCharging']` |  |
+| batteryExclamation | `icon['icon-batteryExclamation']` |  |
 | batteryFull | `icon['icon-batteryFull']` |  |
 | batteryHalf | `icon['icon-batteryHalf']` |  |
 | bell | `icon['icon-bell']` |  |
 | bellConcierge | `icon['icon-bellConcierge']` |  |
+| bellRing | `icon['icon-bellRing']` |  |
 | bellSlash | `icon['icon-bellSlash']` |  |
 | bicycle | `icon['icon-bicycle']` |  |
 | bluetooth | `icon['icon-bluetooth']` |  |
@@ -87,6 +93,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | book | `icon['icon-book']` |  |
 | bookmark | `icon['icon-bookmark']` |  |
 | bookOpen | `icon['icon-bookOpen']` |  |
+| boombox | `icon['icon-boombox']` |  |
 | bowArrow | `icon['icon-bowArrow']` |  |
 | box | `icon['icon-box']` |  |
 | boxesStacked | `icon['icon-boxesStacked']` |  |
@@ -111,6 +118,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | calculator | `icon['icon-calculator']` |  |
 | calendar | `icon['icon-calendar']` |  |
 | calendarCheck | `icon['icon-calendarCheck']` |  |
+| calendarClock | `icon['icon-calendarClock']` |  |
 | calendarDay | `icon['icon-calendarDay']` |  |
 | calendarPlus | `icon['icon-calendarPlus']` |  |
 | calendarXmark | `icon['icon-calendarXmark']` |  |
@@ -136,8 +144,8 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | chevronRight | `icon['icon-chevronRight']` |  |
 | chevronUp | `icon['icon-chevronUp']` |  |
 | circle | `icon['icon-circle']` | core |
-| circleCheck | `icon['icon-circleCheck']` | core |
-| circleInfo | `icon['icon-circleInfo']` | core |
+| circleCheck | `icon['icon-circleCheck']` |  |
+| circleInfo | `icon['icon-circleInfo']` |  |
 | circleMinus | `icon['icon-circleMinus']` |  |
 | circleNodes | `icon['icon-circleNodes']` |  |
 | circlePause | `icon['icon-circlePause']` |  |
@@ -145,7 +153,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | circlePlus | `icon['icon-circlePlus']` |  |
 | circleQuestion | `icon['icon-circleQuestion']` |  |
 | circleStop | `icon['icon-circleStop']` |  |
-| circleXmark | `icon['icon-circleXmark']` | core |
+| circleXmark | `icon['icon-circleXmark']` |  |
 | clipboard | `icon['icon-clipboard']` |  |
 | clipboardCheck | `icon['icon-clipboardCheck']` |  |
 | clipboardList | `icon['icon-clipboardList']` |  |
@@ -167,6 +175,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | copy | `icon['icon-copy']` |  |
 | copyright | `icon['icon-copyright']` |  |
 | couch | `icon['icon-couch']` |  |
+| court | `icon['icon-court']` |  |
 | cpu | `icon['icon-cpu']` |  |
 | creditCard | `icon['icon-creditCard']` |  |
 | crown | `icon['icon-crown']` |  |
@@ -182,6 +191,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | dice | `icon['icon-dice']` |  |
 | dolly | `icon['icon-dolly']` |  |
 | doorClosed | `icon['icon-doorClosed']` |  |
+| doorOpen | `icon['icon-doorOpen']` |  |
 | download | `icon['icon-download']` |  |
 | droplet | `icon['icon-droplet']` |  |
 | dumbbell | `icon['icon-dumbbell']` |  |
@@ -231,6 +241,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | footer | `icon['icon-footer']` |  |
 | forklift | `icon['icon-forklift']` |  |
 | formEdit | `icon['icon-formEdit']` |  |
+| frown | `icon['icon-frown']` |  |
 
 ## G
 
@@ -253,8 +264,8 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 
 | Icona | Codice | Note |
 | --- | --- | --- |
-| hamburger | `icon['icon-hamburger']` | core |
-| hamburgerTwo | `icon['icon-hamburgerTwo']` | core |
+| hamburger | `icon['icon-hamburger']` |  |
+| hamburgerTwo | `icon['icon-hamburgerTwo']` |  |
 | hammer | `icon['icon-hammer']` |  |
 | handHoldingBox | `icon['icon-handHoldingBox']` |  |
 | handHoldingDollar | `icon['icon-handHoldingDollar']` |  |
@@ -326,9 +337,10 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | Icona | Codice | Note |
 | --- | --- | --- |
 | magnet | `icon['icon-magnet']` |  |
-| magnifyingGlass | `icon['icon-magnifyingGlass']` | core |
+| magnifyingGlass | `icon['icon-magnifyingGlass']` |  |
 | map | `icon['icon-map']` |  |
 | mapPin | `icon['icon-mapPin']` |  |
+| mapPinCheck | `icon['icon-mapPinCheck']` |  |
 | mapPinned | `icon['icon-mapPinned']` |  |
 | masksTheater | `icon['icon-masksTheater']` |  |
 | medal | `icon['icon-medal']` |  |
@@ -340,7 +352,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | modal | `icon['icon-modal']` |  |
 | moneyBill | `icon['icon-moneyBill']` |  |
 | monitor | `icon['icon-monitor']` |  |
-| moon | `icon['icon-moon']` | core |
+| moon | `icon['icon-moon']` |  |
 | motorcycle | `icon['icon-motorcycle']` |  |
 | mountain | `icon['icon-mountain']` |  |
 | mouse | `icon['icon-mouse']` |  |
@@ -354,6 +366,12 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | newspaper | `icon['icon-newspaper']` |  |
 | note | `icon['icon-note']` |  |
 
+## O
+
+| Icona | Codice | Note |
+| --- | --- | --- |
+| octagonXmark | `icon['icon-octagonXmark']` |  |
+
 ## P
 
 | Icona | Codice | Note |
@@ -361,6 +379,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | paintbrush | `icon['icon-paintbrush']` |  |
 | palette | `icon['icon-palette']` |  |
 | paperclip | `icon['icon-paperclip']` |  |
+| partyPopper | `icon['icon-partyPopper']` |  |
 | pause | `icon['icon-pause']` |  |
 | paw | `icon['icon-paw']` |  |
 | pencil | `icon['icon-pencil']` |  |
@@ -372,6 +391,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | percent | `icon['icon-percent']` |  |
 | person | `icon['icon-person']` |  |
 | personCane | `icon['icon-personCane']` |  |
+| personRunning | `icon['icon-personRunning']` |  |
 | phone | `icon['icon-phone']` |  |
 | phoneCall | `icon['icon-phoneCall']` |  |
 | piggyBank | `icon['icon-piggyBank']` |  |
@@ -406,6 +426,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | reply | `icon['icon-reply']` |  |
 | rewind | `icon['icon-rewind']` |  |
 | rocket | `icon['icon-rocket']` |  |
+| route | `icon['icon-route']` |  |
 | ruler | `icon['icon-ruler']` |  |
 | rulerAngle | `icon['icon-rulerAngle']` |  |
 | rulerStraight | `icon['icon-rulerStraight']` |  |
@@ -424,6 +445,8 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | server | `icon['icon-server']` |  |
 | share | `icon['icon-share']` |  |
 | shield | `icon['icon-shield']` |  |
+| shieldCheck | `icon['icon-shieldCheck']` |  |
+| shirt | `icon['icon-shirt']` |  |
 | shoePrints | `icon['icon-shoePrints']` |  |
 | sidebar | `icon['icon-sidebar']` |  |
 | signpost | `icon['icon-signpost']` |  |
@@ -443,13 +466,14 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | squareMinus | `icon['icon-squareMinus']` |  |
 | squarePlus | `icon['icon-squarePlus']` |  |
 | squareX | `icon['icon-squareX']` |  |
-| star | `icon['icon-star']` | core |
+| star | `icon['icon-star']` |  |
 | steps | `icon['icon-steps']` |  |
 | stop | `icon['icon-stop']` |  |
 | stopwatch | `icon['icon-stopwatch']` |  |
 | store | `icon['icon-store']` |  |
 | summary | `icon['icon-summary']` |  |
-| sun | `icon['icon-sun']` | core |
+| sun | `icon['icon-sun']` |  |
+| sunrise | `icon['icon-sunrise']` |  |
 | swap | `icon['icon-swap']` |  |
 
 ## T
@@ -470,7 +494,7 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | toggleOn | `icon['icon-toggleOn']` |  |
 | trash | `icon['icon-trash']` |  |
 | tree | `icon['icon-tree']` |  |
-| triangleExclamation | `icon['icon-triangleExclamation']` | core |
+| triangleExclamation | `icon['icon-triangleExclamation']` |  |
 | trophy | `icon['icon-trophy']` |  |
 | truck | `icon['icon-truck']` |  |
 | tv | `icon['icon-tv']` |  |
@@ -487,9 +511,11 @@ Indice: [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g
 | user | `icon['icon-user']` |  |
 | userCheck | `icon['icon-userCheck']` |  |
 | userGear | `icon['icon-userGear']` |  |
+| userKey | `icon['icon-userKey']` |  |
 | userMinus | `icon['icon-userMinus']` |  |
 | userPlus | `icon['icon-userPlus']` |  |
 | users | `icon['icon-users']` |  |
+| userShield | `icon['icon-userShield']` |  |
 | userXmark | `icon['icon-userXmark']` |  |
 | utensils | `icon['icon-utensils']` |  |
 
